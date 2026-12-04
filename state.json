@@ -1485,7 +1485,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-04T11:38:05Z",
+      "checked_at": "2026-12-04T11:53:18Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -1998,20 +1998,6 @@
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2021-m1-16-2/102086/": {
-          "badge": null,
-          "chip": "M1 Max",
-          "config": "Apple MacBook Pro 2021 M1 Apple M1 Max 10 Core 64.0 GB 1000 GB 16.2 \" rymdgrå NL (Nederländsk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2021-m1-16-2/102086c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 21765,
-          "ram_gb": 64.0,
-          "ssd_gb": 1000.0,
-          "was_price": null
-        },
         "/p/apple-macbook-pro-2021-m1-16-2/102086b/": {
           "badge": null,
           "chip": "M1 Max",
@@ -2037,7 +2023,7 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 16.2",
-          "price": 21165,
+          "price": 20955,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": 43021
@@ -2243,7 +2229,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 13669,
+          "price": 13525,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2553,7 +2539,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 28259,
+          "price": 28289,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3323,7 +3309,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-04T11:31:35Z",
+      "checked_at": "2026-12-04T11:46:38Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60458b/": {
@@ -3497,7 +3483,7 @@
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Pro 12 Core 32.0 GB 512 GB 16.2 \" rymdgrå DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 16.2",
-          "price": 21429,
+          "price": 21455,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 38090
@@ -3572,7 +3558,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-04T11:31:46Z",
+      "checked_at": "2026-12-04T11:46:47Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/289046c/": {
