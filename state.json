@@ -1485,7 +1485,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-04T11:23:30Z",
+      "checked_at": "2026-12-04T11:38:05Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -1606,7 +1606,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 4285,
+          "price": 5095,
           "ram_gb": 8.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -3323,7 +3323,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-04T11:16:44Z",
+      "checked_at": "2026-12-04T11:31:35Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60458b/": {
@@ -3370,17 +3370,6 @@
           "ssd_gb": 256.0,
           "was_price": 85381
         },
-        "/p/apple-mac-studio-2022-m1-max/72461/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M1 Max",
-          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
-          "matched": true,
-          "name": "Apple Mac Studio 2022 M1 Max",
-          "price": 17389,
-          "ram_gb": 32.0,
-          "ssd_gb": 512.0,
-          "was_price": 25763
-        },
         "/p/apple-mac-studio-2023-m2-max/170159b/": {
           "badge": null,
           "chip": "M2 Max",
@@ -3420,7 +3409,7 @@
           "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 1000 GB 13.6 \" Polstjärnan DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Air 2025 | 13.6",
-          "price": 22899,
+          "price": 23055,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": 24642
@@ -3546,17 +3535,6 @@
           "ssd_gb": 2000.0,
           "was_price": 53779
         },
-        "/p/apple-macbook-pro-2026-m5-max-18-32-16/422788/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M5 Max",
-          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 36.0 GB 2000 GB 16.2 \" rymdsvart DK (Dansk)",
-          "matched": true,
-          "name": "Apple MacBook Pro 2026 M5 Max 18-Core CPU | 32-Core GPU | 16",
-          "price": 55295,
-          "ram_gb": 36.0,
-          "ssd_gb": 2000.0,
-          "was_price": 57141
-        },
         "/p/apple-macbook-pro-2026-m5-max-18-32-16/422891aa/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M5 Max",
@@ -3594,19 +3572,19 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-04T11:16:53Z",
+      "checked_at": "2026-12-04T11:31:46Z",
       "label": "Mac Studio",
       "offers": {
-        "/p/apple-mac-studio-2022-m1-max/72461/": {
+        "/p/apple-mac-studio-2022-m1-max/289046c/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M1 Max",
           "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
           "matched": true,
           "name": "Apple Mac Studio 2022 M1 Max",
-          "price": 17389,
-          "ram_gb": 32.0,
-          "ssd_gb": 512.0,
-          "was_price": 25763
+          "price": 31765,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": 33495
         },
         "/p/apple-mac-studio-2022-m1-ultra/73532aa/": {
           "badge": "Bara ett fåtal kvar",
