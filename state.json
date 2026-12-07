@@ -29,18 +29,18 @@
       "url": "https://www.refurbed.se/p/apple-imac-2024-m4-10core/275253/"
     },
     "apple-mac-mini-2023-m2-pro|M2 Pro|32|1000": {
-      "price": 14719,
+      "price": 14249,
       "proof_validation": {
         "chip": "M2 Pro",
-        "price": 14719,
+        "price": 14249,
         "ram_gb": 32.0,
-        "sha256": "24899c37b8046d2dd2c24b4be568240d0a9dace43aba846243a4cc1c35f20ac7",
+        "sha256": "619e7b7fe24952b08dd0da3cc99e127f4ba152b2b54243bdafa4d91ac22543ce",
         "ssd_gb": 1000.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-11-24/14719kr-1236aff7338ac4ed.png",
-      "seen_at": "2026-11-24T05:37:22Z",
-      "url": "https://www.refurbed.se/p/apple-mac-mini-2023-m2-pro/127539/"
+      "screenshot": "price-proofs/2026-12-07/14249kr-e0dae828e95a0d41.png",
+      "seen_at": "2026-12-07T11:38:54Z",
+      "url": "https://www.refurbed.se/p/apple-mac-mini-2023-m2-pro/129170b/"
     },
     "apple-mac-mini-2023-m2-pro|M2 Pro|32|2000": {
       "price": 19795,
@@ -1499,7 +1499,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-07T11:22:25Z",
+      "checked_at": "2026-12-07T11:38:54Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -3405,7 +3405,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-07T11:16:36Z",
+      "checked_at": "2026-12-07T11:31:44Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60458b/": {
@@ -3441,16 +3441,16 @@
           "ssd_gb": 512.0,
           "was_price": 13129
         },
-        "/p/apple-mac-mini-2023-m2-pro/377016c/": {
+        "/p/apple-mac-mini-2023-m2-pro/129170b/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M2 Pro",
           "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
           "matched": true,
           "name": "Apple Mac Mini 2023 M2 Pro",
-          "price": 22219,
+          "price": 14249,
           "ram_gb": 32.0,
-          "ssd_gb": 2000.0,
-          "was_price": 28291
+          "ssd_gb": 1000.0,
+          "was_price": 28965
         },
         "/p/apple-mac-pro-2019/47540/": {
           "badge": "Bara ett fåtal kvar",
@@ -3540,13 +3540,13 @@
           "ssd_gb": 512.0,
           "was_price": 38175
         },
-        "/p/apple-macbook-pro-2020-133-tb/85630c/": {
-          "badge": null,
+        "/p/apple-macbook-pro-2020-133-tb/72574c/": {
+          "badge": "Bara ett fåtal kvar",
           "chip": "",
-          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver US (US-engelska)",
+          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" rymdgrå SE (Svensk)",
           "matched": false,
           "name": "Apple MacBook Pro 2020 | 13.3",
-          "price": 6845,
+          "price": 7065,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 28066
@@ -3676,7 +3676,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-07T11:16:43Z",
+      "checked_at": "2026-12-07T11:31:52Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/65251b/": {
