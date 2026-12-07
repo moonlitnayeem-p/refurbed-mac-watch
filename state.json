@@ -1499,7 +1499,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-07T09:08:51Z",
+      "checked_at": "2026-12-07T09:23:27Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -2209,7 +2209,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 17345,
+          "price": 18105,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3405,7 +3405,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-07T09:01:58Z",
+      "checked_at": "2026-12-07T09:16:40Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60458b/": {
@@ -3562,16 +3562,27 @@
           "ssd_gb": 512.0,
           "was_price": 28179
         },
-        "/p/apple-macbook-pro-2021-m1-16-2/131253c/": {
+        "/p/apple-macbook-pro-2021-m1-16-2/82008c/": {
           "badge": "Bästsäljare",
           "chip": "M1 Pro",
-          "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" silver SE (Svensk)",
+          "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 16.2",
-          "price": 14535,
+          "price": 16289,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 35928
+        },
+        "/p/apple-macbook-pro-2021-m1-16-2/92901c/": {
+          "badge": "Bästsäljare",
+          "chip": "M1 Max",
+          "config": "Apple MacBook Pro 2021 M1 Apple M1 Max 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå US (US-engelska)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2021 M1 | 16.2",
+          "price": 15615,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 36378
         },
         "/p/apple-macbook-pro-2021-m1-max-24-core-gpu-16-2/481089b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3605,17 +3616,6 @@
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 38175
-        },
-        "/p/apple-macbook-pro-2024-m4-14/282198b/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M4 Max",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 14 Core 36.0 GB 1000 GB 14.2 \" silver DK (Dansk)",
-          "matched": true,
-          "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 33889,
-          "ram_gb": 36.0,
-          "ssd_gb": 1000.0,
-          "was_price": 42667
         },
         "/p/apple-macbook-pro-2024-m4-16/284740b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3687,7 +3687,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-07T09:02:07Z",
+      "checked_at": "2026-12-07T09:16:49Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/65251b/": {
