@@ -1513,7 +1513,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-09T21:09:22Z",
+      "checked_at": "2026-12-09T21:24:35Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -1667,20 +1667,6 @@
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
-        },
-        "/p/apple-mac-studio-2022-m1-ultra/73532aa/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M1 Ultra",
-          "config": "Mac Studio 2022 M1 Ultra - Rekonditionerad Stationär Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-studio-2022-m1-ultra/73532aa/"
-          ],
-          "matched": true,
-          "name": "Apple Mac Studio 2022 M1 Ultra",
-          "price": 39349,
-          "ram_gb": 64.0,
-          "ssd_gb": 4000.0,
-          "was_price": 64651
         },
         "/p/apple-macbook-pro-2021-m1-14/111653c/": {
           "badge": null,
@@ -3616,7 +3602,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-09T21:01:54Z",
+      "checked_at": "2026-12-09T21:16:57Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-10core/275341/": {
@@ -3898,7 +3884,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-09T21:02:03Z",
+      "checked_at": "2026-12-09T21:17:06Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/65251b/": {
@@ -3914,9 +3900,6 @@
         },
         "/p/apple-mac-studio-2022-m1-ultra/73532aa/": {
           "badge": "Bara ett fåtal kvar",
-          "canonical_aliases": [
-            "/p/apple-mac-studio-2022-m1-ultra/"
-          ],
           "chip": "M1 Ultra",
           "config": "Mac Studio 2022 M1 Ultra - Rekonditionerad Stationär Dator",
           "matched": true,
