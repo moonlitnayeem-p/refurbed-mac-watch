@@ -757,6 +757,20 @@
       "seen_at": "2026-09-24T14:09:14Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2021-m1-max-24-core-gpu-16-2/481089c/"
     },
+    "apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2|M1 Pro|32|512": {
+      "price": 13769,
+      "proof_validation": {
+        "chip": "M1 Pro",
+        "price": 13769,
+        "ram_gb": 32.0,
+        "sha256": "deadf4bda8aba76a2e406afaa76bf093071d31abcf87ff4dc93cd6a429eac1b6",
+        "ssd_gb": 512.0,
+        "version": 1
+      },
+      "screenshot": "price-proofs/2026-12-09/13769kr-a1c6a12f5d5bed74.png",
+      "seen_at": "2026-12-09T12:23:13Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083b/"
+    },
     "apple-macbook-pro-2023-m2-14|M2 Max|32|1000": {
       "price": 20245,
       "proof_validation": {
@@ -1499,7 +1513,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-09T12:07:52Z",
+      "checked_at": "2026-12-09T12:23:13Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2020-10g-lan-27/279445/": {
@@ -2162,424 +2176,241 @@
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/111675/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå SE (Svensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/",
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43325,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111677/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå NL (Nederländsk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111679/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå DE (Tysk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111680/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå ES (Spansk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111681/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå PT (Portugisisk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111683/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå FR (Fransk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/111686/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå IT (Italiensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209651/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå AR (arabiska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209652/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå RU (ryska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209655/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå DK (Dansk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43249,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209657/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå US (US-engelska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/",
-            "/p/apple-macbook-pro-2023-m2-14/287069c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209658/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå BE (Belgisk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209659/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå FI (finska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43345,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/209661/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 2000 GB 14.2 \" rymdgrå CZ (Tjeckiska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/111675/",
-            "/p/apple-macbook-pro-2023-m2-14/209657/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 43315,
-          "ram_gb": 96.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/286898c/": {
+        "/p/apple-macbook-pro-2023-m2-14/286872b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/286949c/": {
+        "/p/apple-macbook-pro-2023-m2-14/286918aa/": {
+          "badge": null,
+          "chip": "M2 Max",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 8000 GB 14.2 \" rymdgrå DE (Tysk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2023-m2-14/286918aa/",
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 65609,
+          "ram_gb": 96.0,
+          "ssd_gb": 8000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m2-14/286940b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå ES (Spansk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/286992c/": {
+        "/p/apple-macbook-pro-2023-m2-14/286983b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå FR (Fransk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/287035c/": {
+        "/p/apple-macbook-pro-2023-m2-14/287026b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå IT (Italiensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313645c/": {
+        "/p/apple-macbook-pro-2023-m2-14/287069b/": {
           "badge": null,
           "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå UK (UK-engelska)",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå US (US-engelska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313646c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309022b/": {
           "badge": null,
           "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå DK (Dansk)",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå AR (arabiska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313647c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309023b/": {
+          "badge": null,
+          "chip": "M2 Max",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå RU (ryska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 27545,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m2-14/309024b/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 14.2",
-          "price": 29695,
+          "price": 27755,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
-          "was_price": 48345
+          "was_price": 43396
         },
-        "/p/apple-macbook-pro-2023-m2-14/313648c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309027b/": {
+          "badge": null,
+          "chip": "M2 Max",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå DK (Dansk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 27689,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m2-14/309028b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå FI (finska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313649c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309029b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå CZ (Tjeckiska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27699,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313650c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309030b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå BE (Belgisk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313653c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309031b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå NL (Nederländsk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/313654c/": {
+        "/p/apple-macbook-pro-2023-m2-14/309032b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå PT (Portugisisk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": true,
           "name": "",
-          "price": 29695,
+          "price": 27545,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/514460c/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå LT (litauiska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 29695,
-          "ram_gb": 64.0,
-          "ssd_gb": 1000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-14/89054c/": {
+        "/p/apple-macbook-pro-2023-m2-14/89054b/": {
           "badge": null,
           "chip": "M2 Pro",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Pro 12 Core 16.0 GB 1000 GB 14.2 \" rymdgrå SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": false,
           "name": "",
-          "price": 16569,
+          "price": 17575,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m2-14/97081c/": {
+        "/p/apple-macbook-pro-2023-m2-14/97081b/": {
           "badge": null,
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 32.0 GB 1000 GB 14.2 \" rymdgrå SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-14/313647c/"
+            "/p/apple-macbook-pro-2023-m2-14/309024b/"
           ],
           "matched": false,
           "name": "",
-          "price": 23415,
+          "price": 25395,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3462,7 +3293,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-09T12:01:54Z",
+      "checked_at": "2026-12-09T12:16:43Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-10core/275341/": {
@@ -3630,6 +3461,17 @@
           "ssd_gb": 512.0,
           "was_price": 35974
         },
+        "/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M1 Pro",
+          "config": "Apple MacBook Pro 2021 M1 Pro Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå DE (Tysk)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2021 M1 Pro | 16-Core GPU | 16.2",
+          "price": 13769,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 35974
+        },
         "/p/apple-macbook-pro-2023-m2-14/309107c/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M2 Pro",
@@ -3711,7 +3553,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-09T12:02:01Z",
+      "checked_at": "2026-12-09T12:16:51Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/65251b/": {
