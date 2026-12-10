@@ -1513,7 +1513,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-10T18:23:59Z",
+      "checked_at": "2026-12-10T18:38:31Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -1528,20 +1528,6 @@
           "price": 6985,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": null
-        },
-        "/p/apple-mac-mini-2018/58172b/": {
-          "badge": null,
-          "chip": "",
-          "config": "Apple Mac Mini 2018 - Rekonditionerad Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-mini-2018/95775c/"
-          ],
-          "matched": false,
-          "name": "",
-          "price": 4769,
-          "ram_gb": 16.0,
-          "ssd_gb": 1000.0,
           "was_price": null
         },
         "/p/apple-mac-mini-2018/95775c/": {
@@ -1825,6 +1811,20 @@
           "ssd_gb": 1000.0,
           "was_price": null
         },
+        "/p/apple-macbook-pro-2021-m1-16-2/102081/": {
+          "badge": null,
+          "chip": "M1 Max",
+          "config": "Apple MacBook Pro 2021 M1 Apple M1 Max 10 Core 64.0 GB 1000 GB 16.2 \" rymdgrå SE (Svensk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2021-m1-16-2/102081c/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 22895,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
         "/p/apple-macbook-pro-2021-m1-16-2/102081b/": {
           "badge": null,
           "chip": "M1 Max",
@@ -1850,7 +1850,7 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 16.2",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": 43250
@@ -1866,7 +1866,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1882,7 +1882,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1899,7 +1899,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21135,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1915,7 +1915,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1931,7 +1931,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1947,7 +1947,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21135,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1963,7 +1963,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1979,7 +1979,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2043,7 +2043,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2059,7 +2059,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2105,7 +2105,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 21949,
+          "price": 21975,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3538,7 +3538,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-10T18:16:38Z",
+      "checked_at": "2026-12-10T18:31:41Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-10core/275341/": {
@@ -3794,6 +3794,17 @@
           "ssd_gb": 2000.0,
           "was_price": 57446
         },
+        "/p/fair-apple-macbook-pro-2021-m1-14/501617c/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M1 Pro",
+          "config": "FAIR Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 1000 GB 14.2 \" rymdgrå DE (Tysk)",
+          "matched": false,
+          "name": "FAIR Apple MacBook Pro 2021 M1 | 14.2",
+          "price": 15929,
+          "ram_gb": 32.0,
+          "ssd_gb": 1000.0,
+          "was_price": 30858
+        },
         "/p/macbook-pro-2019-154-tb/288348c/": {
           "badge": null,
           "chip": "",
@@ -3820,7 +3831,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-10T18:16:47Z",
+      "checked_at": "2026-12-10T18:31:49Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/65251b/": {
