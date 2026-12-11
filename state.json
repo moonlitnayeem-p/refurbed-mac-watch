@@ -786,18 +786,18 @@
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m2-14/97081c/"
     },
     "apple-macbook-pro-2023-m2-14|M2 Max|32|512": {
-      "price": 20785,
+      "price": 17059,
       "proof_validation": {
         "chip": "M2 Max",
-        "price": 20785,
+        "price": 17059,
         "ram_gb": 32.0,
-        "sha256": "ecc7cd7fbe17b4996e3cf4eb1e92ff98e025bf5ab3570b9ead7f437b0180bf30",
+        "sha256": "c09248e9083ce5661bfb08fdcfa41114a17e2d571b94ca46806fc70a5f732369",
         "ssd_gb": 512.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-10-12/20785kr-b4f5259698e2bfaa.png",
-      "seen_at": "2026-10-12T15:14:53Z",
-      "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m2-14/354870b/"
+      "screenshot": "price-proofs/2026-12-11/17059kr-0ffd4fb09eee59a1.png",
+      "seen_at": "2026-12-11T13:38:44Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m2-14/354863c/"
     },
     "apple-macbook-pro-2023-m2-14|M2 Max|64|1000": {
       "price": 22209,
@@ -1513,7 +1513,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-11T13:22:18Z",
+      "checked_at": "2026-12-11T13:38:44Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -3339,7 +3339,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-11T13:16:33Z",
+      "checked_at": "2026-12-11T13:31:41Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-10core/275341/": {
@@ -3540,6 +3540,17 @@
           "ssd_gb": 512.0,
           "was_price": 36040
         },
+        "/p/apple-macbook-pro-2023-m2-14/354863c/": {
+          "badge": null,
+          "chip": "M2 Max",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 32.0 GB 512 GB 14.2 \" rymdgrå DE (Tysk)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2023 M2 | 14.2",
+          "price": 17059,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 34913
+        },
         "/p/apple-macbook-pro-2023-m2-14/491952b/": {
           "badge": null,
           "chip": "M2 Pro",
@@ -3632,7 +3643,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-11T13:16:40Z",
+      "checked_at": "2026-12-11T13:31:49Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/213404b/": {
