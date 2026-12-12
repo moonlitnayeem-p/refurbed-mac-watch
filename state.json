@@ -1513,7 +1513,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-12T12:38:51Z",
+      "checked_at": "2026-12-12T12:53:36Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -3486,7 +3486,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-12T12:31:44Z",
+      "checked_at": "2026-12-12T12:46:34Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-10core/275341/": {
@@ -3509,7 +3509,7 @@
           "price": 18195,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
-          "was_price": 36491
+          "was_price": 36489
         },
         "/p/apple-imac-5k-2020-27/181667/": {
           "badge": "Bara ett fåtal kvar",
@@ -3542,7 +3542,7 @@
           "price": 22219,
           "ram_gb": 32.0,
           "ssd_gb": 2000.0,
-          "was_price": 28379
+          "was_price": 28378
         },
         "/p/apple-mac-pro-2019/47540/": {
           "badge": "Bara ett fåtal kvar",
@@ -3553,7 +3553,7 @@
           "price": 45425,
           "ram_gb": 32.0,
           "ssd_gb": 256.0,
-          "was_price": 85836
+          "was_price": 85832
         },
         "/p/apple-mac-studio-2022-m1-max/213404b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3561,10 +3561,10 @@
           "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
           "matched": true,
           "name": "Apple Mac Studio 2022 M1 Max",
-          "price": 16379,
+          "price": 16375,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 31083
+          "was_price": 31081
         },
         "/p/apple-mac-studio-2023-m2-max/170159b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3575,7 +3575,7 @@
           "price": 19445,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 27027
+          "was_price": 27026
         },
         "/p/apple-mac-studio-2025-m4-max/309740/": {
           "badge": "Bara ett fåtal kvar",
@@ -3586,7 +3586,7 @@
           "price": 26145,
           "ram_gb": 36.0,
           "ssd_gb": 512.0,
-          "was_price": 33787
+          "was_price": 33785
         },
         "/p/apple-macbook-air-m4-2025-15/308855/": {
           "badge": "Bara ett fåtal kvar",
@@ -3674,7 +3674,7 @@
           "price": 17625,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 36491
+          "was_price": 36489
         },
         "/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3685,7 +3685,7 @@
           "price": 13795,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 36040
+          "was_price": 36038
         },
         "/p/apple-macbook-pro-2023-m2-14/491952b/": {
           "badge": null,
@@ -3751,7 +3751,7 @@
           "price": 48965,
           "ram_gb": 36.0,
           "ssd_gb": 2000.0,
-          "was_price": 57446
+          "was_price": 57443
         },
         "/p/macbook-pro-2019-154-tb/112210c/": {
           "badge": null,
@@ -3779,7 +3779,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-12T12:31:53Z",
+      "checked_at": "2026-12-12T12:46:43Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/213404b/": {
@@ -3788,10 +3788,10 @@
           "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
           "matched": true,
           "name": "Apple Mac Studio 2022 M1 Max",
-          "price": 16379,
+          "price": 16375,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 31083
+          "was_price": 31081
         },
         "/p/apple-mac-studio-2023-m2-max/170159b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3802,7 +3802,7 @@
           "price": 19445,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 27027
+          "was_price": 27026
         },
         "/p/apple-mac-studio-2025-m3-ultra/309774aa/": {
           "badge": null,
@@ -3810,10 +3810,10 @@
           "config": "Apple Mac Studio 2025 M3 Ultra - Kraftfull stationär dator",
           "matched": true,
           "name": "Apple Mac Studio 2025 M3 Ultra",
-          "price": 70205,
+          "price": 70199,
           "ram_gb": 96.0,
           "ssd_gb": 1000.0,
-          "was_price": 70965
+          "was_price": 70962
         },
         "/p/apple-mac-studio-2025-m4-max/309740/": {
           "badge": "Bara ett fåtal kvar",
@@ -3824,7 +3824,7 @@
           "price": 26145,
           "ram_gb": 36.0,
           "ssd_gb": 512.0,
-          "was_price": 33787
+          "was_price": 33785
         }
       },
       "query": "Mac Studio"
