@@ -1541,7 +1541,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-17T23:23:10Z",
+      "checked_at": "2026-12-17T23:37:28Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -2286,6 +2286,7 @@
           "price": 31435,
           "ram_gb": 96.0,
           "ssd_gb": 1000.0,
+          "verification_unknown": true,
           "was_price": null
         },
         "/p/apple-macbook-pro-2023-m2-16-2/289623c/": {
@@ -3331,7 +3332,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-17T23:16:47Z",
+      "checked_at": "2026-12-17T23:31:44Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3477,13 +3478,13 @@
           "ssd_gb": 512.0,
           "was_price": 30715
         },
-        "/p/apple-macbook-pro-2021-m1-16-2/129220c/": {
+        "/p/apple-macbook-pro-2021-m1-16-2/113355c/": {
           "badge": "Bästsäljare",
           "chip": "M1 Pro",
-          "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå DK (Dansk)",
+          "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 16.2",
-          "price": 12755,
+          "price": 13869,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 36271
@@ -3580,7 +3581,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-17T23:16:55Z",
+      "checked_at": "2026-12-17T23:31:51Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461/": {
