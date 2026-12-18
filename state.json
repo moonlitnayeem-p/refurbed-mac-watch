@@ -1541,7 +1541,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-18T10:52:27Z",
+      "checked_at": "2026-12-18T11:07:19Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -2091,21 +2091,6 @@
           "price": 37325,
           "ram_gb": 96.0,
           "ssd_gb": 1000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m2-16-2/289623b/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 96.0 GB 1000 GB 16.2 \" rymdgrå SE (Svensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m2-16-2/289623c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 30899,
-          "ram_gb": 96.0,
-          "ssd_gb": 1000.0,
-          "verification_unknown": true,
           "was_price": null
         },
         "/p/apple-macbook-pro-2023-m2-16-2/289623c/": {
@@ -3137,7 +3122,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-18T10:46:45Z",
+      "checked_at": "2026-12-18T11:01:43Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3250,16 +3235,16 @@
           "ssd_gb": 512.0,
           "was_price": 39586
         },
-        "/p/apple-macbook-pro-2019-16/39683c/": {
-          "badge": null,
+        "/p/apple-macbook-pro-2019-16/27154c/": {
+          "badge": "Bara ett fåtal kvar",
           "chip": "",
-          "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" rymdgrå FR (Fransk)",
+          "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" rymdgrå SE (Svensk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 7915,
+          "price": 7429,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 35174
+          "was_price": 36192
         },
         "/p/apple-macbook-pro-2020-133-tb/85630c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3386,7 +3371,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-18T10:46:54Z",
+      "checked_at": "2026-12-18T11:01:51Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461/": {
