@@ -1541,7 +1541,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-18T21:22:58Z",
+      "checked_at": "2026-12-18T22:08:20Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-mac-mini-2018/47497c/": {
@@ -1609,35 +1609,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 28245,
-          "ram_gb": 32.0,
-          "ssd_gb": 1000.0,
-          "was_price": null
-        },
-        "/p/apple-mac-studio-2023-m2-max/170161/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M2 Max",
-          "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-studio-2023-m2-max/170161/"
-          ],
-          "matched": true,
-          "name": "Apple Mac Studio 2023 M2 Max",
-          "price": 35749,
-          "ram_gb": 64.0,
-          "ssd_gb": 1000.0,
-          "was_price": 34842
-        },
-        "/p/apple-mac-studio-2023-m2-max/170166/": {
-          "badge": null,
-          "chip": "M2 Max",
-          "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-studio-2023-m2-max/170161/"
-          ],
-          "matched": false,
-          "name": "",
-          "price": 27479,
+          "price": 28529,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3345,7 +3317,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-18T21:16:42Z",
+      "checked_at": "2026-12-18T22:01:50Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3594,7 +3566,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-18T21:16:50Z",
+      "checked_at": "2026-12-18T22:01:58Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461/": {
