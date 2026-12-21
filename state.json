@@ -1523,6 +1523,20 @@
       "seen_at": "2026-09-25T16:08:01Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2026-m5-max-18-32-16/422891b/"
     },
+    "apple-macbook-pro-2026-m5-max-18-40-16|M5 Max|64|2000": {
+      "price": 54799,
+      "proof_validation": {
+        "chip": "M5 Max",
+        "price": 54799,
+        "ram_gb": 64.0,
+        "sha256": "5c78f3156f658cbcfd0f9bb56da219e6a1c615380d9eea6cff63aa82f79af62f",
+        "ssd_gb": 2000.0,
+        "version": 1
+      },
+      "screenshot": "price-proofs/2026-12-21/54799kr-8fa2a59bf2f8e485.png",
+      "seen_at": "2026-12-21T13:38:45Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+    },
     "apple-macbook-pro-xdr-2026-m5-max-18-32-16|M5 Max|36|2000": {
       "price": 62209,
       "proof_validation": {
@@ -1541,7 +1555,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-21T13:08:49Z",
+      "checked_at": "2026-12-21T13:38:45Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -1553,7 +1567,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 13495,
+          "price": 13625,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2923,439 +2937,257 @@
           "ssd_gb": 8000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/184471c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258167/": {
           "badge": null,
           "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 48.0 GB 1000 GB 16.2 \" rymdsvart SE (Svensk)",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 14 Core 36.0 GB 1000 GB 16.2 \" rymdsvart SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": false,
           "name": "",
-          "price": 41339,
+          "price": 39545,
+          "ram_gb": 36.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m3-16-2/258175/": {
+          "badge": null,
+          "chip": "M3 Max",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 48.0 GB 1000 GB 16.2 \" silver SE (Svensk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 38299,
           "ram_gb": 48.0,
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258178c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258178/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258179c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258179/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart ES (Spansk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258180c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258180/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart FR (Fransk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258181c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258181/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart IT (Italiensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258182c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258182/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart NL (Nederländsk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258183c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258183/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart PT (Portugisisk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/258184c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258184/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2023 M3 | 16.2",
-          "price": 45899,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": 58381
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/298201c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/258185/": {
           "badge": null,
-          "chip": "M3 Pro",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Pro 12 Core 18.0 GB 512 GB 16.2 \" rymdsvart SE (Svensk)",
+          "chip": "M3 Max",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart UK (UK-engelska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
-          "matched": false,
+          "matched": true,
           "name": "",
-          "price": 22899,
-          "ram_gb": 18.0,
-          "ssd_gb": 512.0,
+          "price": 42399,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/302203c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/302203/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart DK (Dansk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 47065,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/302204c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart US (US-engelska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 46909,
-          "ram_gb": 64.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/302205c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart AR (arabiska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 46909,
-          "ram_gb": 64.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/302206c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart RU (ryska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 46909,
-          "ram_gb": 64.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/302207c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/302207/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart BE (Belgisk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/302208c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/302208/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart FI (finska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46909,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/302209c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/302209/": {
           "badge": null,
           "chip": "M3 Max",
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart CZ (Tjeckiska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 46625,
+          "price": 42399,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/304053c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/304000aa/": {
+          "badge": null,
+          "chip": "M3 Max",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" rymdsvart DE (Tysk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/",
+            "/p/apple-macbook-pro-2023-m3-16-2/304000aa/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 75539,
+          "ram_gb": 128.0,
+          "ssd_gb": 4000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m3-16-2/304001/": {
           "badge": null,
           "chip": "M3 Pro",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Pro 12 Core 36.0 GB 2000 GB 16.2 \" rymdsvart SE (Svensk)",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Pro 12 Core 18.0 GB 2000 GB 16.2 \" rymdsvart DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": false,
           "name": "",
-          "price": 34999,
-          "ram_gb": 36.0,
+          "price": 26765,
+          "ram_gb": 18.0,
           "ssd_gb": 2000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/371403c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/309096aa/": {
           "badge": null,
           "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver CZ (Tjeckiska)",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 8000 GB 16.2 \" rymdsvart DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/304000aa/"
           ],
           "matched": true,
           "name": "",
-          "price": 65379,
+          "price": 95515,
           "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
+          "ssd_gb": 8000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2023-m3-16-2/371404c/": {
+        "/p/apple-macbook-pro-2023-m3-16-2/514260/": {
           "badge": null,
           "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver IT (Italiensk)",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 2000 GB 16.2 \" rymdsvart LT (litauiska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
+            "/p/apple-macbook-pro-2023-m3-16-2/258184/"
           ],
           "matched": true,
           "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371406c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver AR (arabiska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371407c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver RU (ryska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371408c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver PT (Portugisisk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371409c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver NL (Nederländsk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371410c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver FI (finska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371411c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver SE (Svensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/258184c/",
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65955,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371412c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver BE (Belgisk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371413c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver DK (Dansk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65395,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371414c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver FR (Fransk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371415c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver US (US-engelska)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371416c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver ES (Spansk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2023-m3-16-2/371417c/": {
-          "badge": null,
-          "chip": "M3 Max",
-          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 128.0 GB 4000 GB 16.2 \" silver DE (Tysk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2023-m3-16-2/371411c/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 65245,
-          "ram_gb": 128.0,
-          "ssd_gb": 4000.0,
+          "price": 42399,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
           "was_price": null
         },
         "/p/apple-macbook-pro-2024-m4-16/284047/": {
@@ -3525,12 +3357,180 @@
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423098/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart DE (Tysk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423117/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart ES (Spansk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423119/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart SK (slovakiska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423123/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart FR (Fransk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423149/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart DK (Dansk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423158/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart IT (Italiensk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423175/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart PT (Portugisisk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423176/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart NL (Nederländsk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423192/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart PL (Polska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423196/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart UK (UK-engelska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart SE (Svensk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "Apple MacBook Pro 2026 M5 Max 18-Core CPU | 40-Core GPU | 16",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": 70926
+        },
+        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423234/": {
+          "badge": null,
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart FI (finska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 54799,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
         }
       },
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-21T13:01:50Z",
+      "checked_at": "2026-12-21T13:31:42Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3550,7 +3550,7 @@
           "config": "iMac 5K 2019 27\" - Rekonditionerad Apple Dator",
           "matched": false,
           "name": "Apple iMac 5K 2019 | 27",
-          "price": 13495,
+          "price": 13625,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 35991
@@ -3790,7 +3790,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-21T13:01:58Z",
+      "checked_at": "2026-12-21T13:31:50Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
