@@ -1541,9 +1541,187 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-21T08:23:35Z",
+      "checked_at": "2026-12-21T08:40:29Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
+        "/p/apple-imac-2017-21-5/180841c/": {
+          "badge": null,
+          "chip": "",
+          "config": "iMac 2017 21.5\" - Rekonditionerad Apple-dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2017-21-5/24532c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 3485,
+          "ram_gb": 16.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-imac-2017-21-5/24532c/": {
+          "badge": null,
+          "chip": "",
+          "config": "iMac 2017 21.5\" - Rekonditionerad Apple-dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2017-21-5/24532c/"
+          ],
+          "matched": false,
+          "name": "Apple iMac 2017 | 21.5",
+          "price": 7379,
+          "ram_gb": 8.0,
+          "ssd_gb": 256.0,
+          "was_price": 16867
+        },
+        "/p/apple-imac-2019-215/152158b/": {
+          "badge": null,
+          "chip": "",
+          "config": "iMac 4K 2019 21.5\" - Rekonditionerad Apple Dator",
+          "matched": false,
+          "name": "Apple iMac 4K 2019 | 21.5",
+          "price": 5769,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 28119
+        },
+        "/p/apple-imac-2021-m1-24/182448b/": {
+          "badge": null,
+          "chip": "M1",
+          "config": "iMac 2021 M1 24\" - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2021-m1-24/58869b/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 13525,
+          "ram_gb": 8.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-imac-2021-m1-24/58869b/": {
+          "badge": "Bästsäljare",
+          "chip": "M1",
+          "config": "iMac 2021 M1 24\" - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2021-m1-24/58869b/"
+          ],
+          "matched": false,
+          "name": "Apple iMac 2021 M1 | 24",
+          "price": 17039,
+          "ram_gb": 16.0,
+          "ssd_gb": 2000.0,
+          "was_price": 26994
+        },
+        "/p/apple-imac-2024-m4-10core/274178/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4",
+          "config": "Apple iMac 2024 M4 10 Core – Kraftfull stationär dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2024-m4-10core/274178/"
+          ],
+          "matched": false,
+          "name": "Apple iMac 2024 M4 10 Core | 24",
+          "price": 29825,
+          "ram_gb": 24.0,
+          "ssd_gb": 2000.0,
+          "was_price": 37346
+        },
+        "/p/apple-imac-2024-m4-10core/274324/": {
+          "badge": null,
+          "chip": "M4",
+          "config": "Apple iMac 2024 M4 10 Core – Kraftfull stationär dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-2024-m4-10core/274178/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 17675,
+          "ram_gb": 16.0,
+          "ssd_gb": 256.0,
+          "was_price": null
+        },
+        "/p/apple-imac-2024-m4-8core/278813aa/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4",
+          "config": "iMac 2024 M4 8 Core - Rekonditionerad Stationär Dator",
+          "matched": false,
+          "name": "Apple iMac 2024 M4 8 Core | 24",
+          "price": 17275,
+          "ram_gb": 16.0,
+          "ssd_gb": 256.0,
+          "was_price": 20580
+        },
+        "/p/apple-imac-2024-m4-8core/278820aa/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4",
+          "config": "iMac 2024 M4 8 Core - Rekonditionerad Stationär Dator",
+          "matched": false,
+          "name": "Apple iMac 2024 M4 8 Core | 24",
+          "price": 17275,
+          "ram_gb": 16.0,
+          "ssd_gb": 256.0,
+          "was_price": 20580
+        },
+        "/p/apple-imac-5k-2017-27/39396c/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "iMac 5K 2017 27\" - Rekonditionerad Apple Dator",
+          "matched": false,
+          "name": "Apple iMac 5K 2017 | 27",
+          "price": 13495,
+          "ram_gb": 16.0,
+          "ssd_gb": 2000.0,
+          "was_price": 33407
+        },
+        "/p/apple-imac-5k-2019-27/60458b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "iMac 5K 2019 27\" - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-5k-2019-27/60458b/"
+          ],
+          "matched": false,
+          "name": "Apple iMac 5K 2019 | 27",
+          "price": 18175,
+          "ram_gb": 32.0,
+          "ssd_gb": 1000.0,
+          "was_price": 36446
+        },
+        "/p/apple-imac-5k-2019-27/67455/": {
+          "badge": null,
+          "chip": "",
+          "config": "iMac 5K 2019 27\" - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-imac-5k-2019-27/60458b/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 12275,
+          "ram_gb": 16.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-imac-5k-2020-27/66155c/": {
+          "badge": null,
+          "chip": "",
+          "config": "iMac 5K 2020 27\" - Rekonditionerad Apple Dator",
+          "matched": false,
+          "name": "Apple iMac 5K 2020 | 27",
+          "price": 12889,
+          "ram_gb": 16.0,
+          "ssd_gb": 1000.0,
+          "was_price": 37121
+        },
+        "/p/apple-mac-mini-2018/109949b/": {
+          "badge": null,
+          "chip": "",
+          "config": "Apple Mac Mini 2018 - Rekonditionerad Dator",
+          "matched": false,
+          "name": "Apple Mac Mini 2018",
+          "price": 7845,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": 21143
+        },
         "/p/apple-mac-mini-2018/47497c/": {
           "badge": null,
           "chip": "",
@@ -1586,33 +1764,309 @@
           "ssd_gb": 512.0,
           "was_price": null
         },
-        "/p/apple-mac-studio-2022-m1-max/289046c/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M1 Max",
-          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-studio-2022-m1-max/289046c/"
-          ],
-          "matched": true,
-          "name": "Apple Mac Studio 2022 M1 Max",
-          "price": 31765,
-          "ram_gb": 64.0,
-          "ssd_gb": 1000.0,
-          "was_price": 33633
-        },
-        "/p/apple-mac-studio-2022-m1-max/65251b/": {
+        "/p/apple-mac-mini-2020-m1/11605b/": {
           "badge": null,
-          "chip": "M1 Max",
-          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
+          "chip": "M1",
+          "config": "Mac Mini 2020 M1 - Rekonditionerad Apple Dator",
           "discovery_parent_paths": [
-            "/p/apple-mac-studio-2022-m1-max/289046c/"
+            "/p/apple-mac-mini-2020-m1/11611c/"
           ],
           "matched": false,
           "name": "",
-          "price": 28459,
+          "price": 5855,
+          "ram_gb": 8.0,
+          "ssd_gb": 256.0,
+          "was_price": null
+        },
+        "/p/apple-mac-mini-2020-m1/11611c/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M1",
+          "config": "Mac Mini 2020 M1 - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2020-m1/11611c/"
+          ],
+          "matched": false,
+          "name": "Apple Mac Mini 2020 M1",
+          "price": 8035,
+          "ram_gb": 16.0,
+          "ssd_gb": 1000.0,
+          "was_price": 16754
+        },
+        "/p/apple-mac-mini-2023-m2-pro/167758aa/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M2 Pro",
+          "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
+          "matched": false,
+          "name": "Apple Mac Mini 2023 M2 Pro",
+          "price": 17299,
+          "ram_gb": 16.0,
+          "ssd_gb": 1000.0,
+          "was_price": 22830
+        },
+        "/p/apple-mac-mini-2023-m2/100045/": {
+          "badge": null,
+          "chip": "M2",
+          "config": "Mac Mini 2023 M2 - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2023-m2/114271/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 7405,
+          "ram_gb": 8.0,
+          "ssd_gb": 256.0,
+          "was_price": null
+        },
+        "/p/apple-mac-mini-2023-m2/114271/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M2",
+          "config": "Mac Mini 2023 M2 - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2023-m2/114271/"
+          ],
+          "matched": false,
+          "name": "Apple Mac Mini 2023 M2",
+          "price": 14765,
+          "ram_gb": 16.0,
+          "ssd_gb": 1000.0,
+          "was_price": 18780
+        },
+        "/p/apple-mac-mini-2023-m2/168575b/": {
+          "badge": null,
+          "chip": "M2",
+          "config": "Mac Mini 2023 M2 - Rekonditionerad Apple Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2023-m2/114271/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 18989,
+          "ram_gb": 24.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-mini-2024-m4-pro/273556aa/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4",
+          "config": "Mac Mini 2024 M4 Pro - Apple Stationär Dator med 10 Kärnor",
+          "matched": false,
+          "name": "Apple Mac Mini 2024 M4 Pro",
+          "price": 21715,
+          "ram_gb": 24.0,
+          "ssd_gb": 1000.0,
+          "was_price": 25081
+        },
+        "/p/apple-mac-mini-2024-m4/273529b/": {
+          "badge": null,
+          "chip": "M4",
+          "config": "Mac Mini 2024 M4 - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2024-m4/273534/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 16419,
+          "ram_gb": 24.0,
+          "ssd_gb": 512.0,
+          "was_price": null
+        },
+        "/p/apple-mac-mini-2024-m4/273534/": {
+          "badge": null,
+          "chip": "M4",
+          "config": "Mac Mini 2024 M4 - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2024-m4/273534/"
+          ],
+          "matched": false,
+          "name": "Apple Mac Mini 2024 M4",
+          "price": 18509,
+          "ram_gb": 16.0,
+          "ssd_gb": 2000.0,
+          "was_price": 23055
+        },
+        "/p/apple-mac-mini-2026-m6/504251/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M6",
+          "config": "Mac mini 2026 M6 - rekonditionerad: kompakt och kraftfull",
+          "matched": false,
+          "name": "Apple Mac mini 2026 M6",
+          "price": 14169,
+          "ram_gb": 16.0,
+          "ssd_gb": 512.0,
+          "was_price": 14279
+        },
+        "/p/apple-mac-pro-2019/35948c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 17889,
+          "ram_gb": 32.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91150c/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "Apple Mac Pro (2019)",
+          "price": 32005,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": 101259
+        },
+        "/p/apple-mac-pro-2019/91151c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31815,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91152c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31815,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91153c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31815,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91154c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31815,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91159c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31615,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-pro-2019/91160c/": {
+          "badge": null,
+          "chip": "",
+          "config": "Mac Pro (2019) - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-pro-2019/91150c/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 31815,
+          "ram_gb": 96.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
+        },
+        "/p/apple-mac-studio-2022-m1-max/300524/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M1 Max",
+          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
+          "matched": false,
+          "name": "Apple Mac Studio 2022 M1 Max",
+          "price": 23129,
+          "ram_gb": 32.0,
+          "ssd_gb": 2000.0,
+          "was_price": 29694
+        },
+        "/p/apple-mac-studio-2023-m2-max/170160b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M2 Max",
+          "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
+          "matched": false,
+          "name": "Apple Mac Studio 2023 M2 Max",
+          "price": 26245,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
+          "was_price": 29582
+        },
+        "/p/apple-mac-studio-2025-m3-ultra/309774/": {
+          "badge": null,
+          "chip": "M3 Ultra",
+          "config": "Apple Mac Studio 2025 M3 Ultra - Kraftfull stationär dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-studio-2025-m3-ultra/309774/"
+          ],
+          "matched": true,
+          "name": "Apple Mac Studio 2025 M3 Ultra",
+          "price": 64449,
+          "ram_gb": 96.0,
+          "ssd_gb": 1000.0,
+          "was_price": 70878
+        },
+        "/p/apple-mac-studio-2025-m3-ultra/309774aa/": {
+          "badge": null,
+          "chip": "M3 Ultra",
+          "config": "Apple Mac Studio 2025 M3 Ultra - Kraftfull stationär dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-studio-2025-m3-ultra/309774/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 70465,
+          "ram_gb": 96.0,
+          "ssd_gb": 1000.0,
           "was_price": null
+        },
+        "/p/apple-mac-studio-2025-m4-max/309740/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4 Max",
+          "config": "Apple Mac Studio 2025 M4 Max - Kraftfull stationär dator",
+          "matched": false,
+          "name": "Apple Mac Studio 2025 M4 Max",
+          "price": 26795,
+          "ram_gb": 36.0,
+          "ssd_gb": 512.0,
+          "was_price": 33745
         },
         "/p/apple-macbook-pro-2019-16/26370/": {
           "badge": null,
@@ -2248,18 +2702,18 @@
           "was_price": null
         },
         "/p/apple-macbook-pro-2023-m2-14/313650c/": {
-          "badge": null,
+          "badge": "Bara ett fåtal kvar",
           "chip": "M2 Max",
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 14.2 \" rymdgrå BE (Belgisk)",
           "discovery_parent_paths": [
             "/p/apple-macbook-pro-2023-m2-14/313647c/"
           ],
           "matched": true,
-          "name": "",
+          "name": "Apple MacBook Pro 2023 M2 | 14.2",
           "price": 26799,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
-          "was_price": null
+          "was_price": 48373
         },
         "/p/apple-macbook-pro-2023-m2-14/313653c/": {
           "badge": null,
@@ -2373,6 +2827,17 @@
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
+        },
+        "/p/apple-macbook-pro-2023-m2-16-2/179662aa/": {
+          "badge": "Bästsäljare",
+          "chip": "M2 Max",
+          "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 1000 GB 16.2 \" rymdgrå BE (Belgisk)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2023 M2 | 16.2",
+          "price": 30899,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": 46348
         },
         "/p/apple-macbook-pro-2023-m2-16-2/277133c/": {
           "badge": null,
@@ -3329,6 +3794,17 @@
           "ssd_gb": 4000.0,
           "was_price": null
         },
+        "/p/apple-macbook-pro-2023-m3-16-2/481249b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M3 Max",
+          "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 8000 GB 16.2 \" rymdsvart BE (Belgisk)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2023 M3 | 16.2",
+          "price": 58505,
+          "ram_gb": 64.0,
+          "ssd_gb": 8000.0,
+          "was_price": 82017
+        },
         "/p/apple-macbook-pro-2024-m4-16/284047/": {
           "badge": null,
           "chip": "M4 Pro",
@@ -3501,7 +3977,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-21T08:16:43Z",
+      "checked_at": "2026-12-21T08:31:47Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3761,7 +4237,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-21T08:16:52Z",
+      "checked_at": "2026-12-21T08:31:55Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461/": {
