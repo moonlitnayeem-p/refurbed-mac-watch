@@ -1555,7 +1555,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-22T12:54:50Z",
+      "checked_at": "2026-12-22T13:40:12Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-8core/278820aa/": {
@@ -1610,7 +1610,7 @@
           "price": 19295,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
-          "was_price": 38207
+          "was_price": 38214
         },
         "/p/apple-mac-mini-2018/109949b/": {
           "badge": "Bara ett fåtal kvar",
@@ -1774,7 +1774,7 @@
           "ssd_gb": 1000.0,
           "was_price": 25060
         },
-        "/p/apple-mac-mini-2024-m4/273529/": {
+        "/p/apple-mac-mini-2024-m4/273529b/": {
           "badge": null,
           "chip": "M4",
           "config": "Mac Mini 2024 M4 - Rekonditionerad Stationär Dator",
@@ -1783,7 +1783,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 12495,
+          "price": 16405,
           "ram_gb": 24.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -1825,7 +1825,7 @@
           "price": 14155,
           "ram_gb": 16.0,
           "ssd_gb": 512.0,
-          "was_price": 14264
+          "was_price": 14267
         },
         "/p/apple-mac-pro-2019/35948c/": {
           "badge": null,
@@ -1966,7 +1966,7 @@
           "price": 26889,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
-          "was_price": 101154
+          "was_price": 101174
         },
         "/p/apple-mac-studio-2022-m1-max/300524/": {
           "badge": "Bara ett fåtal kvar",
@@ -1988,7 +1988,7 @@
           "price": 26225,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
-          "was_price": 29551
+          "was_price": 29557
         },
         "/p/apple-mac-studio-2025-m3-ultra/309774/": {
           "badge": null,
@@ -1999,10 +1999,10 @@
           ],
           "matched": true,
           "name": "Apple Mac Studio 2025 M3 Ultra",
-          "price": 64385,
+          "price": 64395,
           "ram_gb": 96.0,
           "ssd_gb": 1000.0,
-          "was_price": 70805
+          "was_price": 70818
         },
         "/p/apple-mac-studio-2025-m3-ultra/309774aa/": {
           "badge": null,
@@ -3907,7 +3907,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-22T12:46:48Z",
+      "checked_at": "2026-12-22T13:31:49Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3919,7 +3919,7 @@
           "price": 5765,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 28090
+          "was_price": 28095
         },
         "/p/apple-imac-5k-2019-27/60502b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3930,7 +3930,7 @@
           "price": 13615,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 35958
+          "was_price": 35965
         },
         "/p/apple-mac-mini-2018/47497/": {
           "badge": null,
@@ -3963,7 +3963,7 @@
           "price": 44549,
           "ram_gb": 32.0,
           "ssd_gb": 256.0,
-          "was_price": 85642
+          "was_price": 85659
         },
         "/p/apple-mac-studio-2022-m1-max/300524/": {
           "badge": "Bara ett fåtal kvar",
@@ -3982,10 +3982,10 @@
           "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
           "matched": true,
           "name": "Apple Mac Studio 2023 M2 Max",
-          "price": 19399,
+          "price": 19405,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 26966
+          "was_price": 26971
         },
         "/p/apple-mac-studio-2025-m4-max/309740/": {
           "badge": "Bara ett fåtal kvar",
@@ -4049,6 +4049,17 @@
           "matched": false,
           "name": "Apple MacBook Pro 2020 | 13.3",
           "price": 6905,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 28095
+        },
+        "/p/apple-macbook-pro-2020-133-tb/85630/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver US (US-engelska)",
+          "matched": false,
+          "name": "Apple MacBook Pro 2020 | 13.3",
+          "price": 8175,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 28095
@@ -4125,10 +4136,10 @@
           "config": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 36.0 GB 2000 GB 16.3 \" rymdsvart DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU | 32-Core GPU | 16",
-          "price": 62185,
+          "price": 62195,
           "ram_gb": 36.0,
           "ssd_gb": 2000.0,
-          "was_price": 62936
+          "was_price": 62948
         },
         "/p/macbook-pro-2019-154-tb/288348c/": {
           "badge": null,
@@ -4156,7 +4167,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-22T12:46:56Z",
+      "checked_at": "2026-12-22T13:31:58Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
@@ -4176,10 +4187,10 @@
           "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
           "matched": true,
           "name": "Apple Mac Studio 2023 M2 Max",
-          "price": 19399,
+          "price": 19405,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 26966
+          "was_price": 26971
         },
         "/p/apple-mac-studio-2025-m3-ultra/309774/": {
           "badge": null,
@@ -4187,10 +4198,10 @@
           "config": "Apple Mac Studio 2025 M3 Ultra - Kraftfull stationär dator",
           "matched": true,
           "name": "Apple Mac Studio 2025 M3 Ultra",
-          "price": 64385,
+          "price": 64395,
           "ram_gb": 96.0,
           "ssd_gb": 1000.0,
-          "was_price": 70805
+          "was_price": 70818
         },
         "/p/apple-mac-studio-2025-m4-max/309740/": {
           "badge": "Bara ett fåtal kvar",
