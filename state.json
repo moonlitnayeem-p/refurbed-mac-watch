@@ -1555,7 +1555,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-22T02:23:24Z",
+      "checked_at": "2026-12-22T02:38:50Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -3524,40 +3524,12 @@
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
-        },
-        "/p/apple-macbook-pro-2026-m5-max-18-40-16/422988/": {
-          "badge": null,
-          "chip": "M5 Max",
-          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 48.0 GB 2000 GB 16.2 \" silver ES (Spansk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
-          ],
-          "matched": false,
-          "name": "",
-          "price": 59519,
-          "ram_gb": 48.0,
-          "ssd_gb": 2000.0,
-          "was_price": null
-        },
-        "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M5 Max",
-          "config": "Apple MacBook Pro 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 64.0 GB 2000 GB 16.2 \" rymdsvart SE (Svensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
-          ],
-          "matched": true,
-          "name": "Apple MacBook Pro 2026 M5 Max 18-Core CPU | 40-Core GPU | 16",
-          "price": 54799,
-          "ram_gb": 64.0,
-          "ssd_gb": 2000.0,
-          "was_price": 70861
         }
       },
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-22T02:16:41Z",
+      "checked_at": "2026-12-22T02:31:49Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3817,7 +3789,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-22T02:16:49Z",
+      "checked_at": "2026-12-22T02:31:58Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
