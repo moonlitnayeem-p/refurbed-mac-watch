@@ -1583,7 +1583,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-23T17:53:56Z",
+      "checked_at": "2026-12-23T18:10:09Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-8core/278820aa/": {
@@ -1640,6 +1640,17 @@
           "ssd_gb": 512.0,
           "was_price": 38167
         },
+        "/p/apple-mac-mini-2018/109949b/": {
+          "badge": null,
+          "chip": "",
+          "config": "Apple Mac Mini 2018 - Rekonditionerad Dator",
+          "matched": false,
+          "name": "Apple Mac Mini 2018",
+          "price": 7829,
+          "ram_gb": 64.0,
+          "ssd_gb": 2000.0,
+          "was_price": 21099
+        },
         "/p/apple-mac-mini-2018/47497c/": {
           "badge": null,
           "chip": "",
@@ -1663,7 +1674,7 @@
           ],
           "matched": false,
           "name": "Apple Mac Mini 2018",
-          "price": 11309,
+          "price": 9359,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": 30419
@@ -1986,7 +1997,7 @@
           "config": "Mac Studio 2023 M2 Max - Rekonditionerad Apple Dator",
           "matched": false,
           "name": "Apple Mac Studio 2023 M2 Max",
-          "price": 23229,
+          "price": 23129,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": 29520
@@ -3719,7 +3730,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 28999,
+          "price": 27899,
           "ram_gb": 24.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -3910,7 +3921,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-23T17:46:47Z",
+      "checked_at": "2026-12-23T18:01:58Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -4170,7 +4181,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-23T17:46:55Z",
+      "checked_at": "2026-12-23T18:02:06Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
