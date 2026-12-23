@@ -519,18 +519,18 @@
       "url": "https://www.refurbed.se/p/apple-macbook-air-m4-2025/308476/"
     },
     "apple-macbook-air-m4-2025|M4|32|256": {
-      "price": 17699,
+      "price": 16449,
       "proof_validation": {
         "chip": "M4",
-        "price": 17699,
+        "price": 16449,
         "ram_gb": 32.0,
-        "sha256": "0afe0abd9314aa75f977364a8359a26d366025a9d12eb13de354b0e3bb676e34",
+        "sha256": "55834f049524665370fa0a8093774d37d7a89c51f09645b3074a0a9be6c3d422",
         "ssd_gb": 256.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-11-10/17699kr-5bf07fde8ce87ab6.png",
-      "seen_at": "2026-11-10T10:21:58Z",
-      "url": "https://www.refurbed.se/p/apple-macbook-air-m4-2025/308300b/"
+      "screenshot": "price-proofs/2026-12-23/16449kr-1de3c4c9deb1e32f.png",
+      "seen_at": "2026-12-23T18:40:14Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-air-m4-2025/308321c/"
     },
     "apple-macbook-air-m4-2025|M4|32|512": {
       "price": 17395,
@@ -1583,7 +1583,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-23T18:10:09Z",
+      "checked_at": "2026-12-23T18:40:14Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-8core/278820aa/": {
@@ -3921,7 +3921,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-23T18:01:58Z",
+      "checked_at": "2026-12-23T18:31:59Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -4012,16 +4012,16 @@
           "ssd_gb": 2000.0,
           "was_price": 33675
         },
-        "/p/apple-macbook-air-m4-2025/308391c/": {
+        "/p/apple-macbook-air-m4-2025/308321c/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M4",
-          "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 1000 GB 13.6 \" Midnatt SE (Svensk)",
+          "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 256 GB 13.6 \" Midnatt US (US-engelska)",
           "matched": true,
           "name": "Apple MacBook Air 2025 | 13.6",
-          "price": 21199,
+          "price": 16449,
           "ram_gb": 32.0,
-          "ssd_gb": 1000.0,
-          "was_price": 24692
+          "ssd_gb": 256.0,
+          "was_price": 19077
         },
         "/p/apple-macbook-pro-2018-15-4-touc/176450c/": {
           "badge": "Bara ett fåtal kvar",
@@ -4045,13 +4045,13 @@
           "ssd_gb": 512.0,
           "was_price": 34910
         },
-        "/p/apple-macbook-pro-2020-133-tb/590852/": {
+        "/p/apple-macbook-pro-2020-133-tb/97271b/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "",
-          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver CH (Schweizisk)",
+          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver SE (Svensk)",
           "matched": false,
           "name": "Apple MacBook Pro 2020 | 13.3",
-          "price": 10205,
+          "price": 6785,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 28061
@@ -4181,7 +4181,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-23T18:02:06Z",
+      "checked_at": "2026-12-23T18:32:07Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
