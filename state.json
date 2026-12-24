@@ -1583,7 +1583,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-24T14:54:52Z",
+      "checked_at": "2026-12-24T15:10:35Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-8core/278820aa/": {
@@ -1813,6 +1813,20 @@
           "ram_gb": 16.0,
           "ssd_gb": 2000.0,
           "was_price": 23037
+        },
+        "/p/apple-mac-mini-2024-m4/273538/": {
+          "badge": null,
+          "chip": "M4",
+          "config": "Mac Mini 2024 M4 - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2024-m4/273534/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 16689,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": null
         },
         "/p/apple-mac-mini-2026-m6/504251/": {
           "badge": "Bara ett fåtal kvar",
@@ -2739,7 +2753,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 16239,
+          "price": 16339,
           "ram_gb": 16.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -3907,7 +3921,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-24T14:46:50Z",
+      "checked_at": "2026-12-24T15:01:53Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -4178,7 +4192,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-24T14:46:58Z",
+      "checked_at": "2026-12-24T15:02:02Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
