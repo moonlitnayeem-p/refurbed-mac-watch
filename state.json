@@ -1583,7 +1583,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-26T01:53:56Z",
+      "checked_at": "2026-12-26T02:09:57Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-2024-m4-8core/278820aa/": {
@@ -2031,7 +2031,7 @@
           "was_price": 33727
         },
         "/p/apple-macbook-pro-2019-16/50546/": {
-          "badge": "Bara ett fåtal kvar",
+          "badge": null,
           "chip": "",
           "config": "Apple MacBook Pro 2019 Intel Core i9-9980HK 64.0 GB 512 GB 16.0 \" rymdgrå DE (Tysk)",
           "discovery_parent_paths": [
@@ -2041,11 +2041,11 @@
             "/p/apple-macbook-pro-2019-16/50551/"
           ],
           "matched": false,
-          "name": "Apple MacBook Pro 2019 | 16",
-          "price": 8619,
+          "name": "",
+          "price": 8669,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
-          "was_price": 47222
+          "was_price": null
         },
         "/p/apple-macbook-pro-2019-16/50548/": {
           "badge": null,
@@ -2099,7 +2099,7 @@
           "was_price": null
         },
         "/p/apple-macbook-pro-2019-16/50551/": {
-          "badge": null,
+          "badge": "Bara ett fåtal kvar",
           "chip": "",
           "config": "Apple MacBook Pro 2019 Intel Core i9-9980HK 64.0 GB 512 GB 16.0 \" rymdgrå NL (Nederländsk)",
           "discovery_parent_paths": [
@@ -2109,11 +2109,11 @@
             "/p/apple-macbook-pro-2019-16/50551/"
           ],
           "matched": false,
-          "name": "",
+          "name": "Apple MacBook Pro 2019 | 16",
           "price": 8625,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
-          "was_price": null
+          "was_price": 47222
         },
         "/p/apple-macbook-pro-2019-16/50554/": {
           "badge": null,
@@ -2129,6 +2129,20 @@
           "name": "",
           "price": 8669,
           "ram_gb": 64.0,
+          "ssd_gb": 512.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2019-16/60032/": {
+          "badge": null,
+          "chip": "",
+          "config": "Apple MacBook Pro 2019 Intel Core i9-9980HK 16.0 GB 512 GB 16.0 \" rymdgrå US (US-engelska)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2019-16/50551/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 7159,
+          "ram_gb": 16.0,
           "ssd_gb": 512.0,
           "was_price": null
         },
@@ -3902,7 +3916,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-26T01:46:46Z",
+      "checked_at": "2026-12-26T02:01:50Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -4026,16 +4040,16 @@
           "ssd_gb": 512.0,
           "was_price": 39350
         },
-        "/p/apple-macbook-pro-2019-16/26374c/": {
+        "/p/apple-macbook-pro-2019-16/27154c/": {
           "badge": null,
           "chip": "",
-          "config": "Apple MacBook Pro 2019 Intel Core i9-9980HK 32.0 GB 512 GB 16.0 \" rymdgrå SE (Svensk)",
+          "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" rymdgrå SE (Svensk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 8065,
+          "price": 8079,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 40475
+          "was_price": 35976
         },
         "/p/apple-macbook-pro-2020-133-tb/97271b/": {
           "badge": "Bara ett fåtal kvar",
@@ -4184,7 +4198,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-26T01:46:53Z",
+      "checked_at": "2026-12-26T02:01:59Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
