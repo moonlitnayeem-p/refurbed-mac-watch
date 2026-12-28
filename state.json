@@ -758,18 +758,18 @@
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2021-m1-max-24-core-gpu-16-2/481089c/"
     },
     "apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2|M1 Pro|32|512": {
-      "price": 13769,
+      "price": 11685,
       "proof_validation": {
         "chip": "M1 Pro",
-        "price": 13769,
+        "price": 11685,
         "ram_gb": 32.0,
-        "sha256": "deadf4bda8aba76a2e406afaa76bf093071d31abcf87ff4dc93cd6a429eac1b6",
+        "sha256": "18aeaa78d31afb159a8042f7b3dc2c1281ca340198b01e495da38f4df7640b18",
         "ssd_gb": 512.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-12-09/13769kr-a1c6a12f5d5bed74.png",
-      "seen_at": "2026-12-09T12:23:13Z",
-      "url": "https://www.refurbed.se/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083b/"
+      "screenshot": "price-proofs/2026-12-28/11685kr-3689a68db8d25d83.png",
+      "seen_at": "2026-12-28T12:24:54Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083c/"
     },
     "apple-macbook-pro-2023-m2-14|M2 Max|32|1000": {
       "price": 20245,
@@ -1565,6 +1565,20 @@
       "seen_at": "2026-12-21T13:38:45Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2026-m5-max-18-40-16/423224/"
     },
+    "apple-macbook-pro-2026-m6-12-cpu-12-gpu-14|M6 Pro|32|1000": {
+      "price": 30639,
+      "proof_validation": {
+        "chip": "M6 Pro",
+        "price": 30639,
+        "ram_gb": 32.0,
+        "sha256": "589524d0f823258ebc3dd5af38be80fb3f5a5e45413f1bc52d8276fc2377093c",
+        "ssd_gb": 1000.0,
+        "version": 1
+      },
+      "screenshot": "price-proofs/2026-12-28/30639kr-32b0e68afd360157.png",
+      "seen_at": "2026-12-28T12:24:54Z",
+      "url": "https://www.refurbed.se/p/apple-macbook-pro-2026-m6-12-cpu-12-gpu-14/552562aa/"
+    },
     "apple-macbook-pro-xdr-2026-m5-max-18-32-16|M5 Max|36|2000": {
       "price": 62055,
       "proof_validation": {
@@ -1583,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-28T12:08:00Z",
+      "checked_at": "2026-12-28T12:24:54Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -1795,6 +1809,17 @@
           "ram_gb": 24.0,
           "ssd_gb": 1000.0,
           "was_price": 25036
+        },
+        "/p/apple-mac-mini-2024-m4-pro/273581b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M4",
+          "config": "Mac Mini 2024 M4 Pro - Apple Stationär Dator med 10 Kärnor",
+          "matched": false,
+          "name": "Apple Mac Mini 2024 M4 Pro",
+          "price": 19115,
+          "ram_gb": 24.0,
+          "ssd_gb": 1000.0,
+          "was_price": 27508
         },
         "/p/apple-mac-mini-2024-m4/273529b/": {
           "badge": null,
@@ -3582,7 +3607,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-28T12:01:44Z",
+      "checked_at": "2026-12-28T12:17:26Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3695,24 +3720,35 @@
           "ssd_gb": 512.0,
           "was_price": 39301
         },
-        "/p/apple-macbook-pro-2019-16/26374c/": {
+        "/p/apple-macbook-pro-2019-16/48256b/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "",
-          "config": "Apple MacBook Pro 2019 Intel Core i9-9980HK 32.0 GB 512 GB 16.0 \" rymdgrå SE (Svensk)",
+          "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" silver DE (Tysk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 8075,
+          "price": 6645,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 40425
+          "was_price": 38178
         },
-        "/p/apple-macbook-pro-2020-133-tb/72574c/": {
+        "/p/apple-macbook-pro-2020-133-tb/85630/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "",
-          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" rymdgrå SE (Svensk)",
+          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver US (US-engelska)",
           "matched": false,
           "name": "Apple MacBook Pro 2020 | 13.3",
-          "price": 5855,
+          "price": 7985,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 28069
+        },
+        "/p/apple-macbook-pro-2020-133-tb/97271b/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "Apple MacBook Pro 2020 Intel Core i7-1068NG7 32.0 GB 512 GB 13.3 \" silver SE (Svensk)",
+          "matched": false,
+          "name": "Apple MacBook Pro 2020 | 13.3",
+          "price": 6895,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 28069
@@ -3739,6 +3775,17 @@
           "ssd_gb": 512.0,
           "was_price": 35932
         },
+        "/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083c/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M1 Pro",
+          "config": "Apple MacBook Pro 2021 M1 Pro Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå DE (Tysk)",
+          "matched": true,
+          "name": "Apple MacBook Pro 2021 M1 Pro | 16-Core GPU | 16.2",
+          "price": 11685,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 35932
+        },
         "/p/apple-macbook-pro-2023-m2-14/179569c/": {
           "badge": null,
           "chip": "M2 Pro",
@@ -3761,16 +3808,16 @@
           "ssd_gb": 512.0,
           "was_price": 38178
         },
-        "/p/apple-macbook-pro-2024-m4-14/280452/": {
+        "/p/apple-macbook-pro-2024-m4-14/280339c/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M4",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 32.0 GB 2000 GB 14.2 \" rymdsvart DE (Tysk)",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 32.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 29215,
+          "price": 24699,
           "ram_gb": 32.0,
-          "ssd_gb": 2000.0,
-          "was_price": 36156
+          "ssd_gb": 1000.0,
+          "was_price": 29080
         },
         "/p/apple-macbook-pro-2024-m4-16/284740b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3805,24 +3852,13 @@
           "ssd_gb": 2000.0,
           "was_price": 57273
         },
-        "/p/apple-macbook-pro-xdr-2026-m5-max-18-32-16/556357aa/": {
+        "/p/apple-macbook-pro-2026-m6-12-cpu-12-gpu-14/552562aa/": {
           "badge": "Bara ett fåtal kvar",
-          "chip": "M5 Max",
-          "config": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 36.0 GB 2000 GB 16.3 \" rymdsvart DE (Tysk)",
+          "chip": "M6 Pro",
+          "config": "Apple MacBook Pro 2026 M6 12-Core CPU Apple M6 Pro 12 Core 32.0 GB 1000 GB 14.2 \" rymdsvart DE (Tysk)",
           "matched": true,
-          "name": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU | 32-Core GPU | 16",
-          "price": 62139,
-          "ram_gb": 36.0,
-          "ssd_gb": 2000.0,
-          "was_price": 62889
-        },
-        "/p/fair-apple-macbook-pro-2021-m1-14/501617c/": {
-          "badge": null,
-          "chip": "M1 Pro",
-          "config": "FAIR Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 1000 GB 14.2 \" rymdgrå DE (Tysk)",
-          "matched": false,
-          "name": "FAIR Apple MacBook Pro 2021 M1 | 14.2",
-          "price": 14795,
+          "name": "Apple MacBook Pro 2026 M6 12-Core CPU | 12-Core GPU | 14",
+          "price": 30639,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": 30765
@@ -3853,7 +3889,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-28T12:01:51Z",
+      "checked_at": "2026-12-28T12:17:34Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
