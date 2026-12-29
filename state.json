@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-29T14:23:31Z",
+      "checked_at": "2026-12-29T14:38:15Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -1702,17 +1702,6 @@
           "ram_gb": 8.0,
           "ssd_gb": 512.0,
           "was_price": null
-        },
-        "/p/apple-mac-studio-2022-m1-ultra/116777b/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M1 Ultra",
-          "config": "Mac Studio 2022 M1 Ultra - Rekonditionerad Stationär Dator",
-          "matched": true,
-          "name": "Apple Mac Studio 2022 M1 Ultra",
-          "price": 50099,
-          "ram_gb": 128.0,
-          "ssd_gb": 2000.0,
-          "was_price": 56360
         },
         "/p/apple-macbook-pro-2019-16/111717b/": {
           "badge": null,
@@ -3228,7 +3217,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-29T14:17:23Z",
+      "checked_at": "2026-12-29T14:32:11Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -3374,17 +3363,6 @@
           "ssd_gb": 512.0,
           "was_price": 35922
         },
-        "/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083c/": {
-          "badge": "Bara ett fåtal kvar",
-          "chip": "M1 Pro",
-          "config": "Apple MacBook Pro 2021 M1 Pro Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" rymdgrå DE (Tysk)",
-          "matched": true,
-          "name": "Apple MacBook Pro 2021 M1 Pro | 16-Core GPU | 16.2",
-          "price": 11679,
-          "ram_gb": 32.0,
-          "ssd_gb": 512.0,
-          "was_price": 35922
-        },
         "/p/apple-macbook-pro-2023-m2-14/179569c/": {
           "badge": null,
           "chip": "M2 Pro",
@@ -3463,7 +3441,7 @@
           "was_price": 62873
         },
         "/p/fair-apple-macbook-pro-2021-m1-14/501617c/": {
-          "badge": "Bara ett fåtal kvar",
+          "badge": null,
           "chip": "M1 Pro",
           "config": "FAIR Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 1000 GB 14.2 \" rymdgrå DE (Tysk)",
           "matched": false,
@@ -3499,7 +3477,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-29T14:17:31Z",
+      "checked_at": "2026-12-29T14:32:19Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
@@ -3515,9 +3493,6 @@
         },
         "/p/apple-mac-studio-2022-m1-ultra/116777b/": {
           "badge": "Bara ett fåtal kvar",
-          "canonical_aliases": [
-            "/p/apple-mac-studio-2022-m1-ultra/"
-          ],
           "chip": "M1 Ultra",
           "config": "Mac Studio 2022 M1 Ultra - Rekonditionerad Stationär Dator",
           "matched": true,
