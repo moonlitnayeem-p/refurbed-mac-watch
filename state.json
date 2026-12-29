@@ -1580,24 +1580,24 @@
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2026-m6-12-cpu-12-gpu-14/552562aa/"
     },
     "apple-macbook-pro-xdr-2026-m5-max-18-32-16|M5 Max|36|2000": {
-      "price": 62055,
+      "price": 62029,
       "proof_validation": {
         "chip": "M5 Max",
-        "price": 62055,
+        "price": 62029,
         "ram_gb": 36.0,
-        "sha256": "2178df3973f667c89e4bdecfcb21c81223041c7e121107f572a77cd5c4f5b663",
+        "sha256": "b3f9e29c153358b4e33bb2ec601a6cba1d86a888b3569d646f92092497109c25",
         "ssd_gb": 2000.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-12-26/62055kr-44b419a16b215af4.png",
-      "seen_at": "2026-12-26T12:54:41Z",
+      "screenshot": "price-proofs/2026-12-29/62029kr-1285d00982960752.png",
+      "seen_at": "2026-12-29T09:38:50Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-xdr-2026-m5-max-18-32-16/556357aa/"
     }
   },
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-29T09:23:48Z",
+      "checked_at": "2026-12-29T09:38:50Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -3629,7 +3629,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-29T09:16:51Z",
+      "checked_at": "2026-12-29T09:31:50Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3863,16 +3863,16 @@
           "ssd_gb": 2000.0,
           "was_price": 57173
         },
-        "/p/apple-macbook-pro-2026-m6-12-cpu-12-gpu-14/552562aa/": {
+        "/p/apple-macbook-pro-xdr-2026-m5-max-18-32-16/556357aa/": {
           "badge": "Bara ett fåtal kvar",
-          "chip": "M6 Pro",
-          "config": "Apple MacBook Pro 2026 M6 12-Core CPU Apple M6 Pro 12 Core 32.0 GB 1000 GB 14.2 \" rymdsvart DE (Tysk)",
+          "chip": "M5 Max",
+          "config": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU Apple M5 Max 18 Core 36.0 GB 2000 GB 16.3 \" rymdsvart DE (Tysk)",
           "matched": true,
-          "name": "Apple MacBook Pro 2026 M6 12-Core CPU | 12-Core GPU | 14",
-          "price": 30585,
-          "ram_gb": 32.0,
-          "ssd_gb": 1000.0,
-          "was_price": 30711
+          "name": "Apple MacBook Pro PROLED XDR 2026 M5 Max 18-Core CPU | 32-Core GPU | 16",
+          "price": 62029,
+          "ram_gb": 36.0,
+          "ssd_gb": 2000.0,
+          "was_price": 62779
         },
         "/p/macbook-pro-2019-154-tb/288348c/": {
           "badge": null,
@@ -3900,7 +3900,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-29T09:16:59Z",
+      "checked_at": "2026-12-29T09:31:58Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
