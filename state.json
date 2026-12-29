@@ -519,17 +519,17 @@
       "url": "https://www.refurbed.se/p/apple-macbook-air-m4-2025/308476/"
     },
     "apple-macbook-air-m4-2025|M4|32|256": {
-      "price": 16429,
+      "price": 16425,
       "proof_validation": {
         "chip": "M4",
-        "price": 16429,
+        "price": 16425,
         "ram_gb": 32.0,
-        "sha256": "ad597b29efc00d76465a5619813b2e731cace096a36812c9791ff3d48d98a829",
+        "sha256": "76d03744cc5531c9d1c3fcfd27494b4cdd59c865a7a1a081258c508c6f338618",
         "ssd_gb": 256.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-12-26/16429kr-25522151953b66c1.png",
-      "seen_at": "2026-12-26T12:39:44Z",
+      "screenshot": "price-proofs/2026-12-29/16425kr-5df2862481939218.png",
+      "seen_at": "2026-12-29T00:38:02Z",
       "url": "https://www.refurbed.se/p/apple-macbook-air-m4-2025/308321c/"
     },
     "apple-macbook-air-m4-2025|M4|32|512": {
@@ -838,17 +838,17 @@
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m2-14/549321c/"
     },
     "apple-macbook-pro-2023-m2-14|M2 Max|64|8000": {
-      "price": 55855,
+      "price": 55829,
       "proof_validation": {
         "chip": "M2 Max",
-        "price": 55855,
+        "price": 55829,
         "ram_gb": 64.0,
-        "sha256": "a26e91c9da8cc63fcdb68eaab8e868f41456a478102448938c5d4c8165805f74",
+        "sha256": "031ae677dc05cec7f50abf078879142f089c3e2665ac061d84d1d26ed71bcb4d",
         "ssd_gb": 8000.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-12-26/55855kr-dbdbbea1f826c900.png",
-      "seen_at": "2026-12-26T12:39:44Z",
+      "screenshot": "price-proofs/2026-12-29/55829kr-207a01285f91bd68.png",
+      "seen_at": "2026-12-29T00:38:02Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m2-14/286891aa/"
     },
     "apple-macbook-pro-2023-m2-14|M2 Max|96|1000": {
@@ -1174,17 +1174,17 @@
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m3-14/544007/"
     },
     "apple-macbook-pro-2023-m3-14|M3 Max|64|8000": {
-      "price": 68519,
+      "price": 68489,
       "proof_validation": {
         "chip": "M3 Max",
-        "price": 68519,
+        "price": 68489,
         "ram_gb": 64.0,
-        "sha256": "3acc8e9e5d6381a635736408494c57a9cc0e96724e32b08b8419097f8ac359ff",
+        "sha256": "eb13a349726bdb91ca4c24df882b67eb178f52e76b99ff9a8283e735190b73e5",
         "ssd_gb": 8000.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-12-26/68519kr-06ede1679b03347c.png",
-      "seen_at": "2026-12-26T12:39:44Z",
+      "screenshot": "price-proofs/2026-12-29/68489kr-172f20cf4c3d4538.png",
+      "seen_at": "2026-12-29T00:38:02Z",
       "url": "https://www.refurbed.se/p/apple-macbook-pro-2023-m3-14/556300aa/"
     },
     "apple-macbook-pro-2023-m3-14|M3 Max|96|1000": {
@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-29T00:24:18Z",
+      "checked_at": "2026-12-29T00:38:02Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -1667,7 +1667,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 7829,
+          "price": 7815,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1682,10 +1682,10 @@
           ],
           "matched": false,
           "name": "Apple Mac Mini 2018",
-          "price": 7605,
+          "price": 7589,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
-          "was_price": 21104
+          "was_price": 21068
         },
         "/p/apple-mac-mini-2018/47497c/": {
           "badge": null,
@@ -1697,7 +1697,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 6965,
+          "price": 6949,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -1712,7 +1712,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 3609,
+          "price": 3605,
           "ram_gb": 8.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -1727,7 +1727,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 5845,
+          "price": 5835,
           "ram_gb": 8.0,
           "ssd_gb": 256.0,
           "was_price": null
@@ -1741,10 +1741,10 @@
           ],
           "matched": false,
           "name": "Apple Mac Mini 2020 M1",
-          "price": 8019,
+          "price": 7999,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
-          "was_price": 16724
+          "was_price": 16695
         },
         "/p/apple-mac-mini-2023-m2-pro/167758/": {
           "badge": "Bara ett fåtal kvar",
@@ -1752,7 +1752,7 @@
           "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
           "matched": false,
           "name": "Apple Mac Mini 2023 M2 Pro",
-          "price": 11905,
+          "price": 11885,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": 22789
@@ -1766,7 +1766,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 7395,
+          "price": 7379,
           "ram_gb": 8.0,
           "ssd_gb": 256.0,
           "was_price": null
@@ -1780,10 +1780,10 @@
           ],
           "matched": false,
           "name": "Apple Mac Mini 2023 M2",
-          "price": 14739,
+          "price": 14715,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
-          "was_price": 18746
+          "was_price": 18713
         },
         "/p/apple-mac-mini-2023-m2/168575b/": {
           "badge": null,
@@ -1819,7 +1819,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 16389,
+          "price": 16365,
           "ram_gb": 24.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -1833,10 +1833,10 @@
           ],
           "matched": false,
           "name": "Apple Mac Mini 2024 M4",
-          "price": 18475,
+          "price": 18445,
           "ram_gb": 16.0,
           "ssd_gb": 2000.0,
-          "was_price": 23014
+          "was_price": 22974
         },
         "/p/apple-mac-mini-2026-m6/504236aa/": {
           "badge": null,
@@ -1873,7 +1873,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1887,7 +1887,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1901,7 +1901,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1915,7 +1915,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1929,7 +1929,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1943,7 +1943,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -1957,7 +1957,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26649,
+          "price": 26605,
           "ram_gb": 96.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -2046,7 +2046,7 @@
           "config": "Apple Mac Studio 2025 M4 Max - Kraftfull stationär dator",
           "matched": false,
           "name": "Apple Mac Studio 2025 M4 Max",
-          "price": 26519,
+          "price": 26475,
           "ram_gb": 36.0,
           "ssd_gb": 512.0,
           "was_price": 33684
@@ -2060,7 +2060,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 7955,
+          "price": 7939,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2074,7 +2074,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 9505,
+          "price": 9489,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2088,10 +2088,10 @@
           ],
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 11045,
+          "price": 11025,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
-          "was_price": 56148
+          "was_price": 56051
         },
         "/p/apple-macbook-pro-2021-m1-14/66455b/": {
           "badge": null,
@@ -2130,10 +2130,10 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 14.2",
-          "price": 21039,
+          "price": 21005,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
-          "was_price": 36268
+          "was_price": 36205
         },
         "/p/apple-macbook-pro-2021-m1-16-2/187168c/": {
           "badge": null,
@@ -2145,7 +2145,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2160,7 +2160,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2175,7 +2175,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2190,7 +2190,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2204,7 +2204,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 12755,
+          "price": 12375,
           "ram_gb": 16.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2218,7 +2218,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2232,7 +2232,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2246,7 +2246,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2260,7 +2260,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2274,7 +2274,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2288,7 +2288,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2302,7 +2302,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25265,
+          "price": 25219,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2316,7 +2316,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25395,
+          "price": 25355,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2330,7 +2330,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 25475,
+          "price": 25405,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2347,7 +2347,7 @@
           "price": 25555,
           "ram_gb": 64.0,
           "ssd_gb": 512.0,
-          "was_price": 39637
+          "was_price": 39569
         },
         "/p/apple-macbook-pro-2021-m1-16-2/75296c/": {
           "badge": null,
@@ -2372,10 +2372,10 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 14.2",
-          "price": 36909,
+          "price": 36845,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
-          "was_price": 54463
+          "was_price": 54370
         },
         "/p/apple-macbook-pro-2023-m2-14/286891aa/": {
           "badge": "Bara ett fåtal kvar",
@@ -2383,10 +2383,10 @@
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Max 12 Core 64.0 GB 8000 GB 14.2 \" rymdgrå DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 14.2",
-          "price": 55925,
+          "price": 55829,
           "ram_gb": 64.0,
           "ssd_gb": 8000.0,
-          "was_price": 75130
+          "was_price": 75001
         },
         "/p/apple-macbook-pro-2023-m2-14/286918aa/": {
           "badge": null,
@@ -2400,7 +2400,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 61339,
+          "price": 61235,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2414,7 +2414,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 17475,
+          "price": 16999,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2472,7 +2472,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2486,7 +2486,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2500,7 +2500,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2514,7 +2514,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2528,7 +2528,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2542,7 +2542,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2571,7 +2571,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 20139,
+          "price": 19699,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2585,7 +2585,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2599,7 +2599,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51199,
+          "price": 51059,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2613,7 +2613,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2728,7 +2728,7 @@
           "price": 29499,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
-          "was_price": 46264
+          "was_price": 46184
         },
         "/p/apple-macbook-pro-2023-m2-16-2/179656b/": {
           "badge": null,
@@ -2798,7 +2798,7 @@
           "price": 29499,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
-          "was_price": 46264
+          "was_price": 46184
         },
         "/p/apple-macbook-pro-2023-m2-16-2/179663b/": {
           "badge": null,
@@ -2823,7 +2823,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 28295,
+          "price": 28245,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -2837,7 +2837,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2851,7 +2851,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2865,7 +2865,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51239,
+          "price": 51159,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2879,7 +2879,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 51095,
+          "price": 51009,
           "ram_gb": 96.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -2907,7 +2907,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 18739,
+          "price": 18709,
           "ram_gb": 18.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2921,7 +2921,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 30319,
+          "price": 30265,
           "ram_gb": 24.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -2935,7 +2935,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 24385,
+          "price": 24345,
           "ram_gb": 8.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -2949,7 +2949,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 17949,
+          "price": 17919,
           "ram_gb": 16.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2963,7 +2963,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 26715,
+          "price": 26665,
           "ram_gb": 36.0,
           "ssd_gb": 512.0,
           "was_price": null
@@ -2978,7 +2978,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 74019,
+          "price": 73895,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -2992,10 +2992,10 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2023 M3 | 14.2",
-          "price": 68605,
+          "price": 68489,
           "ram_gb": 64.0,
           "ssd_gb": 8000.0,
-          "was_price": 82431
+          "was_price": 82289
         },
         "/p/apple-macbook-pro-2023-m3-14/556301aa/": {
           "badge": null,
@@ -3006,7 +3006,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 68605,
+          "price": 68489,
           "ram_gb": 64.0,
           "ssd_gb": 8000.0,
           "was_price": null
@@ -3020,7 +3020,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 41269,
+          "price": 41199,
           "ram_gb": 48.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3034,7 +3034,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3048,7 +3048,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3062,7 +3062,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3076,7 +3076,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3090,7 +3090,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3104,7 +3104,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3121,7 +3121,7 @@
           "price": 45899,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
-          "was_price": 58282
+          "was_price": 58182
         },
         "/p/apple-macbook-pro-2023-m3-16-2/298201c/": {
           "badge": null,
@@ -3146,7 +3146,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46985,
+          "price": 46915,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3160,7 +3160,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3174,7 +3174,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3188,7 +3188,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3202,7 +3202,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3216,7 +3216,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46829,
+          "price": 46749,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3230,7 +3230,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 46525,
+          "price": 46395,
           "ram_gb": 64.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3258,7 +3258,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65235,
+          "price": 65055,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3272,7 +3272,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3286,7 +3286,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3300,7 +3300,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3314,7 +3314,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3328,7 +3328,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3342,7 +3342,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3371,7 +3371,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3385,7 +3385,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65285,
+          "price": 65185,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3399,7 +3399,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3413,7 +3413,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3427,7 +3427,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3441,7 +3441,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 65135,
+          "price": 65025,
           "ram_gb": 128.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3452,10 +3452,10 @@
           "config": "Apple MacBook Pro 2023 M3 Apple M3 Max 16 Core 64.0 GB 8000 GB 16.2 \" rymdsvart BE (Belgisk)",
           "matched": true,
           "name": "Apple MacBook Pro 2023 M3 | 16.2",
-          "price": 58399,
+          "price": 58295,
           "ram_gb": 64.0,
           "ssd_gb": 8000.0,
-          "was_price": 81869
+          "was_price": 81728
         },
         "/p/apple-macbook-pro-2024-m4-16/284047/": {
           "badge": null,
@@ -3480,7 +3480,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 45985,
+          "price": 45905,
           "ram_gb": 36.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3508,7 +3508,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3522,7 +3522,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3536,7 +3536,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3550,7 +3550,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3564,7 +3564,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66415,
+          "price": 66309,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3581,7 +3581,7 @@
           "price": 65755,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
-          "was_price": 68279
+          "was_price": 68161
         },
         "/p/apple-macbook-pro-2024-m4-16/285754/": {
           "badge": null,
@@ -3592,7 +3592,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3606,7 +3606,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3620,7 +3620,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 66259,
+          "price": 66145,
           "ram_gb": 64.0,
           "ssd_gb": 4000.0,
           "was_price": null
@@ -3629,7 +3629,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-29T00:16:55Z",
+      "checked_at": "2026-12-29T00:31:46Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3660,10 +3660,10 @@
           "config": "Apple Mac Mini 2018 - Rekonditionerad Dator",
           "matched": false,
           "name": "Apple Mac Mini 2018",
-          "price": 6799,
+          "price": 6785,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 13130
+          "was_price": 13107
         },
         "/p/apple-mac-pro-2019/47540/": {
           "badge": "Bara ett fåtal kvar",
@@ -3715,10 +3715,10 @@
           "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 2000 GB 15.3 \" Midnatt DE (Tysk)",
           "matched": true,
           "name": "Apple MacBook Air 2025 | 15.3",
-          "price": 27715,
+          "price": 27669,
           "ram_gb": 32.0,
           "ssd_gb": 2000.0,
-          "was_price": 33684
+          "was_price": 33626
         },
         "/p/apple-macbook-air-m4-2025/308321c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3726,10 +3726,10 @@
           "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 256 GB 13.6 \" Midnatt US (US-engelska)",
           "matched": true,
           "name": "Apple MacBook Air 2025 | 13.6",
-          "price": 16455,
+          "price": 16425,
           "ram_gb": 32.0,
           "ssd_gb": 256.0,
-          "was_price": 19083
+          "was_price": 19050
         },
         "/p/apple-macbook-pro-2018-15-4-touc/176450c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3737,10 +3737,10 @@
           "config": "Apple MacBook Pro 2018 Intel Core i7-8850H 32.0 GB 512 GB 15.4 \" silver US (US-engelska)",
           "matched": false,
           "name": "Apple MacBook Pro 2018 | 15.4",
-          "price": 5565,
+          "price": 5555,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 39300
+          "was_price": 39233
         },
         "/p/apple-macbook-pro-2019-16/48256b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3748,10 +3748,10 @@
           "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" silver DE (Tysk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 6649,
+          "price": 6639,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 38177
+          "was_price": 38111
         },
         "/p/apple-macbook-pro-2020-133-tb/85630/": {
           "badge": "Bara ett fåtal kvar",
@@ -3762,7 +3762,7 @@
           "price": 7985,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 28068
+          "was_price": 28020
         },
         "/p/apple-macbook-pro-2021-m1-14/75153c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3770,10 +3770,10 @@
           "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 8 Core 32.0 GB 512 GB 14.2 \" rymdgrå FR (Fransk)",
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 14.2",
-          "price": 12385,
+          "price": 12349,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 30427
+          "was_price": 30375
         },
         "/p/apple-macbook-pro-2021-m1-16-2/131253c/": {
           "badge": "Bästsäljare",
@@ -3781,10 +3781,10 @@
           "config": "Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 512 GB 16.2 \" silver SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2021 M1 | 16.2",
-          "price": 12829,
+          "price": 12805,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 35931
+          "was_price": 35869
         },
         "/p/apple-macbook-pro-2021-m1-pro-16-core-gpu-16-2/481083c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3803,10 +3803,10 @@
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Pro 10 Core 32.0 GB 512 GB 14.2 \" rymdgrå US (US-engelska)",
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 14.2",
-          "price": 19085,
+          "price": 19055,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 31662
+          "was_price": 31608
         },
         "/p/apple-macbook-pro-2023-m2-16-2/309720c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3814,10 +3814,10 @@
           "config": "Apple MacBook Pro 2023 M2 Apple M2 Pro 12 Core 32.0 GB 512 GB 16.2 \" rymdgrå SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2023 M2 | 16.2",
-          "price": 17345,
+          "price": 17315,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 38177
+          "was_price": 38111
         },
         "/p/apple-macbook-pro-2024-m4-14/280339c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3828,7 +3828,7 @@
           "price": 24699,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
-          "was_price": 29079
+          "was_price": 29029
         },
         "/p/apple-macbook-pro-2024-m4-16/284740b/": {
           "badge": "Bara ett fåtal kvar",
@@ -3839,7 +3839,7 @@
           "price": 38399,
           "ram_gb": 36.0,
           "ssd_gb": 1000.0,
-          "was_price": 46039
+          "was_price": 45960
         },
         "/p/apple-macbook-pro-2026-m5-max-18-32-14/421449aa/": {
           "badge": "Bara ett fåtal kvar",
@@ -3880,10 +3880,10 @@
           "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 256 GB 15.4 \" rymdgrå US (US-engelska)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 15.4",
-          "price": 7295,
+          "price": 7279,
           "ram_gb": 32.0,
           "ssd_gb": 256.0,
-          "was_price": 35931
+          "was_price": 35869
         },
         "/p/macbook-pro-2019-154-tb/55328c/": {
           "badge": null,
@@ -3891,16 +3891,16 @@
           "config": "Apple MacBook Pro 2019 Intel Core i9-9880H 32.0 GB 512 GB 15.4 \" silver FR (Fransk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 15.4",
-          "price": 7865,
+          "price": 7849,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
-          "was_price": 38177
+          "was_price": 38111
         }
       },
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-29T00:17:04Z",
+      "checked_at": "2026-12-29T00:31:53Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
