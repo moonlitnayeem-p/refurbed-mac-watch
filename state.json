@@ -43,17 +43,17 @@
       "url": "https://www.refurbed.se/p/apple-mac-mini-2023-m2-pro/129170b/"
     },
     "apple-mac-mini-2023-m2-pro|M2 Pro|32|2000": {
-      "price": 19795,
+      "price": 19079,
       "proof_validation": {
         "chip": "M2 Pro",
-        "price": 19795,
+        "price": 19079,
         "ram_gb": 32.0,
-        "sha256": "20a4e971c8065fefaccfb78ea1624aa1c6dbf412c14e32346ed8fa8c31438c8c",
+        "sha256": "32a4e57ae924ce0937a31e4294c0bd3b99e99756e4a8417fda276418d6988cfc",
         "ssd_gb": 2000.0,
         "version": 1
       },
-      "screenshot": "price-proofs/2026-11-27/19795kr-f493766c96a032ed.png",
-      "seen_at": "2026-11-27T13:39:55Z",
+      "screenshot": "price-proofs/2026-12-30/19079kr-2fa4b0089ba2cb48.png",
+      "seen_at": "2026-12-30T10:38:37Z",
       "url": "https://www.refurbed.se/p/apple-mac-mini-2023-m2-pro/377016/"
     },
     "apple-mac-mini-2023-m2-pro|M2 Pro|32|512": {
@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-30T10:24:34Z",
+      "checked_at": "2026-12-30T10:38:37Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -1712,19 +1712,18 @@
           "ssd_gb": 512.0,
           "was_price": null
         },
-        "/p/apple-mac-mini-2020-m1/11605b/": {
+        "/p/apple-mac-mini-2020-m1/11606b/": {
           "badge": null,
           "chip": "M1",
           "config": "Mac Mini 2020 M1 - Rekonditionerad Apple Dator",
           "discovery_parent_paths": [
-            "/p/apple-mac-mini-2020-m1/11611b/",
             "/p/apple-mac-mini-2020-m1/11611c/"
           ],
           "matched": false,
           "name": "",
-          "price": 5809,
+          "price": 6079,
           "ram_gb": 8.0,
-          "ssd_gb": 256.0,
+          "ssd_gb": 512.0,
           "was_price": null
         },
         "/p/apple-mac-mini-2020-m1/11611c/": {
@@ -1745,12 +1744,29 @@
           "badge": "Bara ett fåtal kvar",
           "chip": "M2 Pro",
           "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2023-m2-pro/167758/"
+          ],
           "matched": false,
           "name": "Apple Mac Mini 2023 M2 Pro",
           "price": 11899,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": 22781
+        },
+        "/p/apple-mac-mini-2023-m2-pro/377016/": {
+          "badge": null,
+          "chip": "M2 Pro",
+          "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-mini-2023-m2-pro/167758/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 19079,
+          "ram_gb": 32.0,
+          "ssd_gb": 2000.0,
+          "was_price": null
         },
         "/p/apple-mac-mini-2023-m2/100045/": {
           "badge": null,
@@ -3762,7 +3778,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-30T10:16:54Z",
+      "checked_at": "2026-12-30T10:31:52Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -3786,6 +3802,17 @@
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 13125
+        },
+        "/p/apple-mac-mini-2023-m2-pro/377016/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "M2 Pro",
+          "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
+          "matched": true,
+          "name": "Apple Mac Mini 2023 M2 Pro",
+          "price": 19079,
+          "ram_gb": 32.0,
+          "ssd_gb": 2000.0,
+          "was_price": 28282
         },
         "/p/apple-mac-pro-2019/47540/": {
           "badge": "Bara ett fåtal kvar",
@@ -4033,7 +4060,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-30T10:17:02Z",
+      "checked_at": "2026-12-30T10:31:59Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
