@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-30T14:54:00Z",
+      "checked_at": "2026-12-30T15:10:31Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -2011,7 +2011,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 112339,
+          "price": 113465,
           "ram_gb": 192.0,
           "ssd_gb": 2000.0,
           "was_price": null
@@ -3632,7 +3632,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 24699,
+          "price": 24799,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3660,7 +3660,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 34699,
+          "price": 34599,
           "ram_gb": 48.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3689,7 +3689,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3703,7 +3703,7 @@
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": 53549
@@ -3732,7 +3732,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3746,7 +3746,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3760,7 +3760,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3774,7 +3774,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3788,7 +3788,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3802,7 +3802,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3816,7 +3816,7 @@
           ],
           "matched": true,
           "name": "",
-          "price": 45499,
+          "price": 45399,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3830,7 +3830,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 32599,
+          "price": 32499,
           "ram_gb": 24.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3881,7 +3881,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-30T14:46:49Z",
+      "checked_at": "2026-12-30T15:02:13Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -3894,6 +3894,17 @@
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 35882
+        },
+        "/p/apple-imac-5k-2020-27/181667/": {
+          "badge": "Bara ett fåtal kvar",
+          "chip": "",
+          "config": "iMac 5K 2020 27\" - Rekonditionerad Apple Dator",
+          "matched": false,
+          "name": "Apple iMac 5K 2020 | 27",
+          "price": 15675,
+          "ram_gb": 32.0,
+          "ssd_gb": 512.0,
+          "was_price": 29152
         },
         "/p/apple-mac-mini-2018/47497/": {
           "badge": null,
@@ -4077,7 +4088,7 @@
           "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 32.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 24699,
+          "price": 24799,
           "ram_gb": 32.0,
           "ssd_gb": 1000.0,
           "was_price": 29040
@@ -4088,7 +4099,7 @@
           "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 14 Core 36.0 GB 1000 GB 16.2 \" rymdsvart SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 16",
-          "price": 36599,
+          "price": 35999,
           "ram_gb": 36.0,
           "ssd_gb": 1000.0,
           "was_price": 45978
@@ -4126,17 +4137,6 @@
           "ssd_gb": 2000.0,
           "was_price": 62803
         },
-        "/p/fair-apple-macbook-pro-2021-m1-14/501617c/": {
-          "badge": null,
-          "chip": "M1 Pro",
-          "config": "FAIR Apple MacBook Pro 2021 M1 Apple M1 Pro 10 Core 32.0 GB 1000 GB 14.2 \" rymdgrå DE (Tysk)",
-          "matched": false,
-          "name": "FAIR Apple MacBook Pro 2021 M1 | 14.2",
-          "price": 14215,
-          "ram_gb": 32.0,
-          "ssd_gb": 1000.0,
-          "was_price": 30723
-        },
         "/p/macbook-pro-2019-154-tb/208514c/": {
           "badge": null,
           "chip": "",
@@ -4163,7 +4163,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-30T14:46:56Z",
+      "checked_at": "2026-12-30T15:02:21Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
