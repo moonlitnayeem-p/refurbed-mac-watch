@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-30T11:52:59Z",
+      "checked_at": "2026-12-30T12:07:54Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -1623,7 +1623,7 @@
           ],
           "matched": false,
           "name": "",
-          "price": 10939,
+          "price": 11049,
           "ram_gb": 16.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -1701,20 +1701,6 @@
           "ssd_gb": 512.0,
           "was_price": null
         },
-        "/p/apple-mac-studio-2022-m1-max/288880/": {
-          "badge": null,
-          "chip": "M1 Max",
-          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
-          "discovery_parent_paths": [
-            "/p/apple-mac-studio-2022-m1-max/288880b/"
-          ],
-          "matched": true,
-          "name": "",
-          "price": 23769,
-          "ram_gb": 64.0,
-          "ssd_gb": 1000.0,
-          "was_price": null
-        },
         "/p/apple-mac-studio-2022-m1-max/288880b/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M1 Max",
@@ -1728,6 +1714,20 @@
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": 36142
+        },
+        "/p/apple-mac-studio-2022-m1-max/65251b/": {
+          "badge": null,
+          "chip": "M1 Max",
+          "config": "Mac Studio 2022 M1 Max - Rekonditionerad Stationär Dator",
+          "discovery_parent_paths": [
+            "/p/apple-mac-studio-2022-m1-max/288880b/"
+          ],
+          "matched": false,
+          "name": "",
+          "price": 28115,
+          "ram_gb": 32.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
         },
         "/p/apple-macbook-pro-2021-m1-14/66455b/": {
           "badge": null,
@@ -3497,7 +3497,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-30T11:46:46Z",
+      "checked_at": "2026-12-30T12:01:53Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/60502b/": {
@@ -3528,7 +3528,7 @@
           "config": "Mac Mini 2023 M2 Pro - Rekonditionerad Stationär Dator",
           "matched": true,
           "name": "Apple Mac Mini 2023 M2 Pro",
-          "price": 19079,
+          "price": 19269,
           "ram_gb": 32.0,
           "ssd_gb": 2000.0,
           "was_price": 28282
@@ -3599,16 +3599,16 @@
           "ssd_gb": 2000.0,
           "was_price": 33672
         },
-        "/p/apple-macbook-air-m4-2025/308321c/": {
+        "/p/apple-macbook-air-m4-2025/308439c/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M4",
-          "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 256 GB 13.6 \" Midnatt US (US-engelska)",
+          "config": "Apple MacBook Air 2025 Apple M4 32.0 GB 512 GB 13.6 \" silver US (US-engelska)",
           "matched": true,
           "name": "Apple MacBook Air 2025 | 13.6",
-          "price": 16445,
+          "price": 18205,
           "ram_gb": 32.0,
-          "ssd_gb": 256.0,
-          "was_price": 19076
+          "ssd_gb": 512.0,
+          "was_price": 21883
         },
         "/p/apple-macbook-pro-2018-15-4-touc/176450c/": {
           "badge": "Bara ett fåtal kvar",
@@ -3627,7 +3627,7 @@
           "config": "Apple MacBook Pro 2019 Intel Core i7-9750H 32.0 GB 512 GB 16.0 \" rymdgrå DE (Tysk)",
           "matched": false,
           "name": "Apple MacBook Pro 2019 | 16",
-          "price": 6485,
+          "price": 6459,
           "ram_gb": 32.0,
           "ssd_gb": 512.0,
           "was_price": 35917
@@ -3779,7 +3779,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-30T11:46:54Z",
+      "checked_at": "2026-12-30T12:02:01Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/72461b/": {
