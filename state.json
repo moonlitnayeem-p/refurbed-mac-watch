@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2026-12-31T13:24:53Z",
+      "checked_at": "2026-12-31T13:39:32Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -3573,22 +3573,6 @@
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2024-m4-14/280339c/": {
-          "badge": null,
-          "chip": "M4",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 32.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
-          "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/",
-            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
-          ],
-          "matched": false,
-          "name": "",
-          "price": 24799,
-          "ram_gb": 32.0,
-          "ssd_gb": 1000.0,
-          "verification_unknown": true,
-          "was_price": null
-        },
         "/p/apple-macbook-pro-2024-m4-14/281479/": {
           "badge": null,
           "chip": "M4 Pro",
@@ -3833,7 +3817,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2026-12-31T13:17:01Z",
+      "checked_at": "2026-12-31T13:31:58Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -4045,16 +4029,16 @@
           "ssd_gb": 512.0,
           "was_price": 38085
         },
-        "/p/apple-macbook-pro-2024-m4-14/280339c/": {
+        "/p/apple-macbook-pro-2024-m4-14/282163c/": {
           "badge": "Bara ett fåtal kvar",
-          "chip": "M4",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 32.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
+          "chip": "M4 Max",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 14 Core 36.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 24799,
-          "ram_gb": 32.0,
+          "price": 36399,
+          "ram_gb": 36.0,
           "ssd_gb": 1000.0,
-          "was_price": 29009
+          "was_price": 42567
         },
         "/p/apple-macbook-pro-2024-m4-16/284971b/": {
           "badge": "Bara ett fåtal kvar",
@@ -4126,7 +4110,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2026-12-31T13:17:09Z",
+      "checked_at": "2026-12-31T13:32:06Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
