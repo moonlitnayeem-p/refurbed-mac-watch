@@ -1597,7 +1597,7 @@
   "version": 2,
   "watches": {
     "apple-silicon-64-plus": {
-      "checked_at": "2027-01-01T10:10:01Z",
+      "checked_at": "2027-01-01T10:23:25Z",
       "label": "Apple silicon Macs · 64 GB+",
       "offers": {
         "/p/apple-imac-5k-2019-27/111560b/": {
@@ -3546,46 +3546,46 @@
           "ssd_gb": 8000.0,
           "was_price": 81904
         },
-        "/p/apple-macbook-pro-2024-m4-14/280033/": {
+        "/p/apple-macbook-pro-2024-m4-14/280007aa/": {
           "badge": null,
           "chip": "M4",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 16.0 GB 1000 GB 14.2 \" rymdsvart DE (Tysk)",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 10 Core 16.0 GB 512 GB 14.2 \" silver DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/"
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
           ],
           "matched": false,
           "name": "",
-          "price": 22239,
+          "price": 22065,
           "ram_gb": 16.0,
-          "ssd_gb": 1000.0,
+          "ssd_gb": 512.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2024-m4-14/281479/": {
+        "/p/apple-macbook-pro-2024-m4-14/280657aa/": {
           "badge": null,
           "chip": "M4 Pro",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 Pro 14 Core 24.0 GB 2000 GB 14.2 \" rymdsvart SE (Svensk)",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Pro 12 Core 24.0 GB 512 GB 14.2 \" silver DE (Tysk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/"
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
           ],
           "matched": false,
           "name": "",
-          "price": 34699,
+          "price": 27189,
           "ram_gb": 24.0,
-          "ssd_gb": 2000.0,
+          "ssd_gb": 512.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2024-m4-14/281886/": {
+        "/p/apple-macbook-pro-2024-m4-14/280920aa/": {
           "badge": null,
           "chip": "M4 Pro",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 Pro 14 Core 48.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Pro 12 Core 48.0 GB 512 GB 14.2 \" rymdsvart US (US-engelska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/"
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
           ],
           "matched": false,
           "name": "",
-          "price": 34599,
+          "price": 29385,
           "ram_gb": 48.0,
-          "ssd_gb": 1000.0,
+          "ssd_gb": 512.0,
           "was_price": null
         },
         "/p/apple-macbook-pro-2024-m4-14/282166/": {
@@ -3603,30 +3603,73 @@
           "ssd_gb": 1000.0,
           "was_price": null
         },
-        "/p/apple-macbook-pro-2024-m4-14/282931/": {
+        "/p/apple-macbook-pro-2024-m4-14/282930aa/": {
+          "badge": null,
+          "chip": "M4 Max",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart DK (Dansk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 50995,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2024-m4-14/282931aa/": {
           "badge": "Bara ett fåtal kvar",
           "chip": "M4 Max",
           "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/"
+            "/p/apple-macbook-pro-2024-m4-14/282931/",
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
           ],
           "matched": true,
           "name": "Apple MacBook Pro 2024 M4 | 14",
-          "price": 45399,
+          "price": 53005,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": 53643
         },
-        "/p/apple-macbook-pro-2024-m4-14/282931aa/": {
+        "/p/apple-macbook-pro-2024-m4-14/282934aa/": {
           "badge": null,
           "chip": "M4 Max",
-          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart SE (Svensk)",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart US (US-engelska)",
           "discovery_parent_paths": [
-            "/p/apple-macbook-pro-2024-m4-14/282931/"
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
           ],
           "matched": true,
           "name": "",
           "price": 53005,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2024-m4-14/282937aa/": {
+          "badge": null,
+          "chip": "M4 Max",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart NL (Nederländsk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 50995,
+          "ram_gb": 64.0,
+          "ssd_gb": 1000.0,
+          "was_price": null
+        },
+        "/p/apple-macbook-pro-2024-m4-14/282947aa/": {
+          "badge": null,
+          "chip": "M4 Max",
+          "config": "Apple MacBook Pro 2024 M4 Apple M4 Max 16 Core 64.0 GB 1000 GB 14.2 \" rymdsvart CH (Schweizisk)",
+          "discovery_parent_paths": [
+            "/p/apple-macbook-pro-2024-m4-14/282931aa/"
+          ],
+          "matched": true,
+          "name": "",
+          "price": 50995,
           "ram_gb": 64.0,
           "ssd_gb": 1000.0,
           "was_price": null
@@ -3691,7 +3734,7 @@
       "query": "Apple Mac 64 GB"
     },
     "best-value-macs": {
-      "checked_at": "2027-01-01T10:01:51Z",
+      "checked_at": "2027-01-01T10:16:47Z",
       "label": "Best-value Macs · Apple silicon · 32 GB+",
       "offers": {
         "/p/apple-imac-2019-215/152158b/": {
@@ -3984,7 +4027,7 @@
       "query": "Apple Mac 32 GB"
     },
     "mac-studio": {
-      "checked_at": "2027-01-01T10:02:00Z",
+      "checked_at": "2027-01-01T10:16:54Z",
       "label": "Mac Studio",
       "offers": {
         "/p/apple-mac-studio-2022-m1-max/300524/": {
